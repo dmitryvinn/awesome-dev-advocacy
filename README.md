@@ -3752,11 +3752,11 @@ AI agent skills (using the open [SKILL.md](https://skillsmp.com) standard) that 
 - [dev-team](https://skillsmp.com/creators/affaan-m/ecc/pi-core-skills-dev-team) — by affaan-m
 	- [GitHub](https://github.com/affaan-m/ECC/tree/main/pi/core/skills/dev-team)
 
-- [flox-environments](https://skillsmp.com/creators/affaan-m/ecc/skills-flox-environments) — by affaan-m
-	- [GitHub](https://github.com/affaan-m/ECC/tree/main/skills/flox-environments)
-
 - [agent-architecture-audit](https://skillsmp.com/creators/affaan-m/ecc/pi-core-skills-agent-architecture-audit) — by affaan-m
 	- [GitHub](https://github.com/affaan-m/ECC/tree/main/pi/core/skills/agent-architecture-audit)
+
+- [flox-environments](https://skillsmp.com/creators/affaan-m/ecc/skills-flox-environments) — by affaan-m
+	- [GitHub](https://github.com/affaan-m/ECC/tree/main/skills/flox-environments)
 
 - [dsh-doc-writing](https://skillsmp.com/creators/deepseek-ai/deepseek-harness/agents-skills-dsh-doc-writing) — by deepseek-ai
 	- [GitHub](https://github.com/deepseek-ai/deepseek-harness/tree/master/.agents/skills/dsh-doc-writing)
@@ -3838,11 +3838,11 @@ AI agent skills (using the open [SKILL.md](https://skillsmp.com) standard) that 
 - [caveman](https://skillsmp.com/creators/juliusbrussee/caveman/skills-caveman) — by JuliusBrussee
 	- [GitHub](https://github.com/JuliusBrussee/caveman/tree/main/skills/caveman)
 
-- [megacave](https://skillsmp.com/creators/juliusbrussee/caveman/skills-megacave) — by JuliusBrussee
-	- [GitHub](https://github.com/JuliusBrussee/caveman/tree/main/skills/megacave)
-
 - [megacave](https://skillsmp.com/creators/juliusbrussee/caveman/plugins-caveman-skills-megacave) — by JuliusBrussee
 	- [GitHub](https://github.com/JuliusBrussee/caveman/tree/main/plugins/caveman/skills/megacave)
+
+- [megacave](https://skillsmp.com/creators/juliusbrussee/caveman/skills-megacave) — by JuliusBrussee
+	- [GitHub](https://github.com/JuliusBrussee/caveman/tree/main/skills/megacave)
 
 - [what-the](https://skillsmp.com/creators/thedotmack/claude-mem/plugin-skills-what-the) — by thedotmack
 	- [GitHub](https://github.com/thedotmack/claude-mem/tree/main/plugin/skills/what-the)
@@ -3880,11 +3880,11 @@ AI agent skills (using the open [SKILL.md](https://skillsmp.com) standard) that 
 - [documentation-lookup](https://skillsmp.com/creators/affaan-m/ecc/skills-documentation-lookup) — by affaan-m
 	- [GitHub](https://github.com/affaan-m/ECC/tree/main/skills/documentation-lookup)
 
-- [docs-governance](https://skillsmp.com/creators/affaan-m/ecc/pi-core-skills-docs-governance) — by affaan-m
-	- [GitHub](https://github.com/affaan-m/ECC/tree/main/pi/core/skills/docs-governance)
-
 - [docs-governance](https://skillsmp.com/creators/affaan-m/ecc/agents-skills-docs-governance) — by affaan-m
 	- [GitHub](https://github.com/affaan-m/ECC/tree/main/.agents/skills/docs-governance)
+
+- [docs-governance](https://skillsmp.com/creators/affaan-m/ecc/pi-core-skills-docs-governance) — by affaan-m
+	- [GitHub](https://github.com/affaan-m/ECC/tree/main/pi/core/skills/docs-governance)
 
 - [living-docs-governance](https://skillsmp.com/creators/affaan-m/ecc/pi-core-skills-living-docs-governance) — by affaan-m
 	- [GitHub](https://github.com/affaan-m/ECC/tree/main/pi/core/skills/living-docs-governance)
@@ -3892,32 +3892,32 @@ AI agent skills (using the open [SKILL.md](https://skillsmp.com) standard) that 
 - [customs-trade-compliance](https://skillsmp.com/creators/affaan-m/ecc/skills-customs-trade-compliance) — by affaan-m
 	- [GitHub](https://github.com/affaan-m/ECC/tree/main/skills/customs-trade-compliance)
 
-- [change-impact](https://skillsmp.com/creators/affaan-m/ecc/pi-core-skills-change-impact) — by affaan-m
-	- [GitHub](https://github.com/affaan-m/ECC/tree/main/pi/core/skills/change-impact)
-
 - [change-impact](https://skillsmp.com/creators/affaan-m/ecc/agents-skills-change-impact) — by affaan-m
 	- [GitHub](https://github.com/affaan-m/ECC/tree/main/.agents/skills/change-impact)
-
-- [module-governance](https://skillsmp.com/creators/affaan-m/ecc/pi-core-skills-module-governance) — by affaan-m
-	- [GitHub](https://github.com/affaan-m/ECC/tree/main/pi/core/skills/module-governance)
 
 - [module-governance](https://skillsmp.com/creators/affaan-m/ecc/agents-skills-module-governance) — by affaan-m
 	- [GitHub](https://github.com/affaan-m/ECC/tree/main/.agents/skills/module-governance)
 
-- [dsh-prose-standard](https://skillsmp.com/creators/deepseek-ai/deepseek-harness/agents-skills-dsh-prose-standard) — by deepseek-ai
-	- [GitHub](https://github.com/deepseek-ai/deepseek-harness/tree/master/.agents/skills/dsh-prose-standard)
+- [change-impact](https://skillsmp.com/creators/affaan-m/ecc/pi-core-skills-change-impact) — by affaan-m
+	- [GitHub](https://github.com/affaan-m/ECC/tree/main/pi/core/skills/change-impact)
+
+- [module-governance](https://skillsmp.com/creators/affaan-m/ecc/pi-core-skills-module-governance) — by affaan-m
+	- [GitHub](https://github.com/affaan-m/ECC/tree/main/pi/core/skills/module-governance)
 
 - [dsh-doc-writing](https://skillsmp.com/creators/deepseek-ai/deepseek-harness/agents-skills-dsh-doc-writing) — by deepseek-ai
 	- [GitHub](https://github.com/deepseek-ai/deepseek-harness/tree/master/.agents/skills/dsh-doc-writing)
 
+- [dsh-prose-standard](https://skillsmp.com/creators/deepseek-ai/deepseek-harness/agents-skills-dsh-prose-standard) — by deepseek-ai
+	- [GitHub](https://github.com/deepseek-ai/deepseek-harness/tree/master/.agents/skills/dsh-prose-standard)
+
 - [credential-recipe-research](https://skillsmp.com/creators/n8n-io/n8n/packages-n8n-instance-ai-skills-credential-recipe-research) — by n8n-io
 	- [GitHub](https://github.com/n8n-io/n8n/tree/master/packages/%40n8n/instance-ai/skills/credential-recipe-research)
 
-- [otel](https://skillsmp.com/creators/microsoft/vscode/github-skills-otel) — by microsoft
-	- [GitHub](https://github.com/microsoft/vscode/tree/main/.github/skills/otel)
-
 - [academy-guide](https://skillsmp.com/creators/anthropics/skills/skills-academy-guide) — by anthropics
 	- [GitHub](https://github.com/anthropics/skills/tree/main/skills/academy-guide)
+
+- [otel](https://skillsmp.com/creators/microsoft/vscode/github-skills-otel) — by microsoft
+	- [GitHub](https://github.com/microsoft/vscode/tree/main/.github/skills/otel)
 
 - [openai-whisper-api](https://skillsmp.com/creators/openclaw/openclaw/skills-openai-whisper-api) — by openclaw
 	- [GitHub](https://github.com/openclaw/openclaw/tree/main/skills/openai-whisper-api)
@@ -3999,11 +3999,11 @@ AI agent skills (using the open [SKILL.md](https://skillsmp.com) standard) that 
 - [content-hash-cache-pattern](https://skillsmp.com/creators/affaan-m/ecc/kiro-skills-content-hash-cache-pattern) — by affaan-m
 	- [GitHub](https://github.com/affaan-m/ECC/tree/main/.kiro/skills/content-hash-cache-pattern)
 
-- [content-engine](https://skillsmp.com/creators/affaan-m/ecc/skills-content-engine) — by affaan-m
-	- [GitHub](https://github.com/affaan-m/ECC/tree/main/skills/content-engine)
-
 - [content-hash-cache-pattern](https://skillsmp.com/creators/affaan-m/ecc/pi-core-skills-content-hash-cache-pattern) — by affaan-m
 	- [GitHub](https://github.com/affaan-m/ECC/tree/main/pi/core/skills/content-hash-cache-pattern)
+
+- [content-engine](https://skillsmp.com/creators/affaan-m/ecc/skills-content-engine) — by affaan-m
+	- [GitHub](https://github.com/affaan-m/ECC/tree/main/skills/content-engine)
 
 - [crosspost](https://skillsmp.com/creators/affaan-m/ecc/agents-skills-crosspost) — by affaan-m
 	- [GitHub](https://github.com/affaan-m/ECC/tree/main/.agents/skills/crosspost)
@@ -4098,20 +4098,20 @@ AI agent skills (using the open [SKILL.md](https://skillsmp.com) standard) that 
 - [react-email](https://skillsmp.com/creators/novuhq/novu/agents-skills-react-email) — by novuhq
 	- [GitHub](https://github.com/novuhq/novu/tree/next/.agents/skills/react-email)
 
-- [testing-for-email-header-injection](https://skillsmp.com/creators/mukul975/anthropic-cybersecurity-skills/skills-testing-for-email-header-injection) — by mukul975
-	- [GitHub](https://github.com/mukul975/Anthropic-Cybersecurity-Skills/tree/main/skills/testing-for-email-header-injection)
-
 - [content-creation](https://skillsmp.com/creators/anthropics/knowledge-work-plugins/marketing-skills-content-creation) — by anthropics
 	- [GitHub](https://github.com/anthropics/knowledge-work-plugins/tree/main/marketing/skills/content-creation)
 
 - [draft-content](https://skillsmp.com/creators/anthropics/knowledge-work-plugins/marketing-skills-draft-content) — by anthropics
 	- [GitHub](https://github.com/anthropics/knowledge-work-plugins/tree/main/marketing/skills/draft-content)
 
-- [internal-comms-community](https://skillsmp.com/creators/davila7/claude-code-templates/cli-tool-components-skills-enterprise-communication-internal-comms-community) — by davila7
-	- [GitHub](https://github.com/davila7/claude-code-templates/tree/main/cli-tool/components/skills/enterprise-communication/internal-comms-community)
+- [testing-for-email-header-injection](https://skillsmp.com/creators/mukul975/anthropic-cybersecurity-skills/skills-testing-for-email-header-injection) — by mukul975
+	- [GitHub](https://github.com/mukul975/Anthropic-Cybersecurity-Skills/tree/main/skills/testing-for-email-header-injection)
 
 - [internal-comms-anthropic](https://skillsmp.com/creators/davila7/claude-code-templates/cli-tool-components-skills-enterprise-communication-internal-comms-anthropic) — by davila7
 	- [GitHub](https://github.com/davila7/claude-code-templates/tree/main/cli-tool/components/skills/enterprise-communication/internal-comms-anthropic)
+
+- [internal-comms-community](https://skillsmp.com/creators/davila7/claude-code-templates/cli-tool-components-skills-enterprise-communication-internal-comms-community) — by davila7
+	- [GitHub](https://github.com/davila7/claude-code-templates/tree/main/cli-tool/components/skills/enterprise-communication/internal-comms-community)
 
 - [blog-ingest](https://skillsmp.com/creators/garrytan/gbrain/plugin-skills-blog-ingest) — by garrytan
 	- [GitHub](https://github.com/garrytan/gbrain/tree/master/plugin/skills/blog-ingest)
@@ -4196,6 +4196,9 @@ AI agent skills (using the open [SKILL.md](https://skillsmp.com) standard) that 
 - [research-ops](https://skillsmp.com/creators/affaan-m/ecc/skills-research-ops) — by affaan-m
 	- [GitHub](https://github.com/affaan-m/ECC/tree/main/skills/research-ops)
 
+- [change-impact](https://skillsmp.com/creators/affaan-m/ecc/agents-skills-change-impact) — by affaan-m
+	- [GitHub](https://github.com/affaan-m/ECC/tree/main/.agents/skills/change-impact)
+
 - [opensource-pipeline](https://skillsmp.com/creators/affaan-m/ecc/docs-ja-jp-skills-opensource-pipeline) — by affaan-m
 	- [GitHub](https://github.com/affaan-m/ECC/tree/main/docs/ja-JP/skills/opensource-pipeline)
 
@@ -4204,9 +4207,6 @@ AI agent skills (using the open [SKILL.md](https://skillsmp.com) standard) that 
 
 - [change-impact](https://skillsmp.com/creators/affaan-m/ecc/pi-core-skills-change-impact) — by affaan-m
 	- [GitHub](https://github.com/affaan-m/ECC/tree/main/pi/core/skills/change-impact)
-
-- [change-impact](https://skillsmp.com/creators/affaan-m/ecc/agents-skills-change-impact) — by affaan-m
-	- [GitHub](https://github.com/affaan-m/ECC/tree/main/.agents/skills/change-impact)
 
 - [osint-investigation](https://skillsmp.com/creators/affaan-m/ecc/skills-osint-investigation) — by affaan-m
 	- [GitHub](https://github.com/affaan-m/ECC/tree/main/skills/osint-investigation)
@@ -4247,6 +4247,9 @@ AI agent skills (using the open [SKILL.md](https://skillsmp.com) standard) that 
 - [continuous-learning-v2](https://skillsmp.com/creators/affaan-m/ecc/skills-continuous-learning-v2) — by affaan-m
 	- [GitHub](https://github.com/affaan-m/ECC/tree/main/skills/continuous-learning-v2)
 
+- [regex-vs-llm-structured-text](https://skillsmp.com/creators/affaan-m/ecc/pi-core-skills-regex-vs-llm-structured-text) — by affaan-m
+	- [GitHub](https://github.com/affaan-m/ECC/tree/main/pi/core/skills/regex-vs-llm-structured-text)
+
 - [deep-research](https://skillsmp.com/creators/affaan-m/ecc/skills-deep-research) — by affaan-m
 	- [GitHub](https://github.com/affaan-m/ECC/tree/main/skills/deep-research)
 
@@ -4255,9 +4258,6 @@ AI agent skills (using the open [SKILL.md](https://skillsmp.com) standard) that 
 
 - [santa-method](https://skillsmp.com/creators/affaan-m/ecc/skills-santa-method) — by affaan-m
 	- [GitHub](https://github.com/affaan-m/ECC/tree/main/skills/santa-method)
-
-- [regex-vs-llm-structured-text](https://skillsmp.com/creators/affaan-m/ecc/pi-core-skills-regex-vs-llm-structured-text) — by affaan-m
-	- [GitHub](https://github.com/affaan-m/ECC/tree/main/pi/core/skills/regex-vs-llm-structured-text)
 
 - [sandbox-bench](https://skillsmp.com/creators/vercel/next.js/agents-skills-sandbox-bench) — by vercel
 	- [GitHub](https://github.com/vercel/next.js/tree/canary/.agents/skills/sandbox-bench)
@@ -4387,17 +4387,17 @@ AI agent skills (using the open [SKILL.md](https://skillsmp.com) standard) that 
 - [community-marketing](https://skillsmp.com/creators/coreyhaines31/marketingskills/skills-community-marketing) — by coreyhaines31
 	- [GitHub](https://github.com/coreyhaines31/marketingskills/tree/main/skills/community-marketing)
 
-- [dotcom-release-marketing](https://skillsmp.com/creators/tldraw/tldraw/skills-dotcom-release-marketing) — by tldraw
-	- [GitHub](https://github.com/tldraw/tldraw/tree/main/skills/dotcom-release-marketing)
-
-- [agent-browser](https://skillsmp.com/creators/moeru-ai/airi/agents-skills-agent-browser) — by moeru-ai
-	- [GitHub](https://github.com/moeru-ai/airi/tree/main/.agents/skills/agent-browser)
-
 - [electron](https://skillsmp.com/creators/vercel-labs/agent-browser/skill-data-electron) — by vercel-labs
 	- [GitHub](https://github.com/vercel-labs/agent-browser/tree/main/skill-data/electron)
 
 - [agent-browser](https://skillsmp.com/creators/vercel-labs/agent-browser/skills-agent-browser) — by vercel-labs
 	- [GitHub](https://github.com/vercel-labs/agent-browser/tree/main/skills/agent-browser)
+
+- [agent-browser](https://skillsmp.com/creators/moeru-ai/airi/agents-skills-agent-browser) — by moeru-ai
+	- [GitHub](https://github.com/moeru-ai/airi/tree/main/.agents/skills/agent-browser)
+
+- [dotcom-release-marketing](https://skillsmp.com/creators/tldraw/tldraw/skills-dotcom-release-marketing) — by tldraw
+	- [GitHub](https://github.com/tldraw/tldraw/tree/main/skills/dotcom-release-marketing)
 
 - [configure](https://skillsmp.com/creators/anthropics/claude-plugins-official/external-plugins-discord-skills-configure) — by anthropics
 	- [GitHub](https://github.com/anthropics/claude-plugins-official/tree/main/external_plugins/discord/skills/configure)
@@ -4405,11 +4405,11 @@ AI agent skills (using the open [SKILL.md](https://skillsmp.com) standard) that 
 - [access](https://skillsmp.com/creators/anthropics/claude-plugins-official/external-plugins-discord-skills-access) — by anthropics
 	- [GitHub](https://github.com/anthropics/claude-plugins-official/tree/main/external_plugins/discord/skills/access)
 
+- [omarchy-contribute](https://skillsmp.com/creators/omacom/omarchy/default-agents-skills-omarchy-contribute) — by omacom
+	- [GitHub](https://github.com/omacom/omarchy/tree/quattro/default/agents/skills/omarchy-contribute)
+
 - [social-publishing](https://skillsmp.com/creators/wshobson/agents/plugins-social-publishing-skills-social-publishing) — by wshobson
 	- [GitHub](https://github.com/wshobson/agents/tree/main/plugins/social-publishing/skills/social-publishing)
-
-- [configure-notifications](https://skillsmp.com/creators/yeachan-heo/oh-my-claudecode/skills-configure-notifications) — by Yeachan-Heo
-	- [GitHub](https://github.com/Yeachan-Heo/oh-my-claudecode/tree/main/skills/configure-notifications)
 
 ### Code Review & Developer Tools
 
@@ -4470,8 +4470,8 @@ AI agent skills (using the open [SKILL.md](https://skillsmp.com) standard) that 
 - [issue-review](https://skillsmp.com/creators/affaan-m/ecc/skills-issue-review) — by affaan-m
 	- [GitHub](https://github.com/affaan-m/ECC/tree/main/skills/issue-review)
 
-- [intent-driven-development](https://skillsmp.com/creators/affaan-m/ecc/pi-core-skills-intent-driven-development) — by affaan-m
-	- [GitHub](https://github.com/affaan-m/ECC/tree/main/pi/core/skills/intent-driven-development)
+- [frontend-a11y](https://skillsmp.com/creators/affaan-m/ecc/pi-core-skills-frontend-a11y) — by affaan-m
+	- [GitHub](https://github.com/affaan-m/ECC/tree/main/pi/core/skills/frontend-a11y)
 
 - [plankton-code-quality](https://skillsmp.com/creators/affaan-m/ecc/docs-ja-jp-skills-plankton-code-quality) — by affaan-m
 	- [GitHub](https://github.com/affaan-m/ECC/tree/main/docs/ja-JP/skills/plankton-code-quality)
@@ -4568,11 +4568,11 @@ AI agent skills (using the open [SKILL.md](https://skillsmp.com) standard) that 
 - [regex-vs-llm-structured-text](https://skillsmp.com/creators/affaan-m/ecc/docs-zh-cn-skills-regex-vs-llm-structured-text) — by affaan-m
 	- [GitHub](https://github.com/affaan-m/ECC/tree/main/docs/zh-CN/skills/regex-vs-llm-structured-text)
 
-- [regex-vs-llm-structured-text](https://skillsmp.com/creators/affaan-m/ecc/pi-core-skills-regex-vs-llm-structured-text) — by affaan-m
-	- [GitHub](https://github.com/affaan-m/ECC/tree/main/pi/core/skills/regex-vs-llm-structured-text)
-
 - [cost-aware-llm-pipeline](https://skillsmp.com/creators/affaan-m/ecc/pi-core-skills-cost-aware-llm-pipeline) — by affaan-m
 	- [GitHub](https://github.com/affaan-m/ECC/tree/main/pi/core/skills/cost-aware-llm-pipeline)
+
+- [regex-vs-llm-structured-text](https://skillsmp.com/creators/affaan-m/ecc/pi-core-skills-regex-vs-llm-structured-text) — by affaan-m
+	- [GitHub](https://github.com/affaan-m/ECC/tree/main/pi/core/skills/regex-vs-llm-structured-text)
 
 - [prompt-caching-strategy](https://skillsmp.com/creators/affaan-m/ecc/skills-prompt-caching-strategy) — by affaan-m
 	- [GitHub](https://github.com/affaan-m/ECC/tree/main/skills/prompt-caching-strategy)
@@ -4583,11 +4583,11 @@ AI agent skills (using the open [SKILL.md](https://skillsmp.com) standard) that 
 - [foundation-models-on-device](https://skillsmp.com/creators/affaan-m/ecc/docs-zh-cn-skills-foundation-models-on-device) — by affaan-m
 	- [GitHub](https://github.com/affaan-m/ECC/tree/main/docs/zh-CN/skills/foundation-models-on-device)
 
-- [foundation-models-on-device](https://skillsmp.com/creators/affaan-m/ecc/pi-core-skills-foundation-models-on-device) — by affaan-m
-	- [GitHub](https://github.com/affaan-m/ECC/tree/main/pi/core/skills/foundation-models-on-device)
-
 - [agent-architecture-audit](https://skillsmp.com/creators/affaan-m/ecc/pi-core-skills-agent-architecture-audit) — by affaan-m
 	- [GitHub](https://github.com/affaan-m/ECC/tree/main/pi/core/skills/agent-architecture-audit)
+
+- [foundation-models-on-device](https://skillsmp.com/creators/affaan-m/ecc/pi-core-skills-foundation-models-on-device) — by affaan-m
+	- [GitHub](https://github.com/affaan-m/ECC/tree/main/pi/core/skills/foundation-models-on-device)
 
 - [gateguard](https://skillsmp.com/creators/affaan-m/ecc/docs-ja-jp-skills-gateguard) — by affaan-m
 	- [GitHub](https://github.com/affaan-m/ECC/tree/main/docs/ja-JP/skills/gateguard)
@@ -4601,11 +4601,11 @@ AI agent skills (using the open [SKILL.md](https://skillsmp.com) standard) that 
 - [data-scraper-agent](https://skillsmp.com/creators/affaan-m/ecc/skills-data-scraper-agent) — by affaan-m
 	- [GitHub](https://github.com/affaan-m/ECC/tree/main/skills/data-scraper-agent)
 
+- [web-perimeter-owasp-2025-audit](https://skillsmp.com/creators/affaan-m/ecc/skills-web-perimeter-owasp-2025-audit) — by affaan-m
+	- [GitHub](https://github.com/affaan-m/ECC/tree/main/skills/web-perimeter-owasp-2025-audit)
+
 - [llm-wiki](https://skillsmp.com/creators/nousresearch/hermes-agent/optional-skills-research-llm-wiki) — by NousResearch
 	- [GitHub](https://github.com/NousResearch/hermes-agent/tree/main/optional-skills/research/llm-wiki)
-
-- [serving-llms-vllm](https://skillsmp.com/creators/nousresearch/hermes-agent/optional-skills-mlops-inference-serving-llms-vllm) — by NousResearch
-	- [GitHub](https://github.com/NousResearch/hermes-agent/tree/main/optional-skills/mlops/inference/serving-llms-vllm)
 
 - [gemini](https://skillsmp.com/creators/openclaw/openclaw/skills-gemini) — by openclaw
 	- [GitHub](https://github.com/openclaw/openclaw/tree/main/skills/gemini)
@@ -4682,11 +4682,11 @@ AI agent skills (using the open [SKILL.md](https://skillsmp.com) standard) that 
 - [ai-regression-testing](https://skillsmp.com/creators/affaan-m/ecc/docs-zh-cn-skills-ai-regression-testing) — by affaan-m
 	- [GitHub](https://github.com/affaan-m/ECC/tree/main/docs/zh-CN/skills/ai-regression-testing)
 
-- [ai-regression-testing](https://skillsmp.com/creators/affaan-m/ecc/skills-ai-regression-testing) — by affaan-m
-	- [GitHub](https://github.com/affaan-m/ECC/tree/main/skills/ai-regression-testing)
-
 - [ai-first-engineering](https://skillsmp.com/creators/affaan-m/ecc/pi-core-skills-ai-first-engineering) — by affaan-m
 	- [GitHub](https://github.com/affaan-m/ECC/tree/main/pi/core/skills/ai-first-engineering)
+
+- [ai-regression-testing](https://skillsmp.com/creators/affaan-m/ecc/skills-ai-regression-testing) — by affaan-m
+	- [GitHub](https://github.com/affaan-m/ECC/tree/main/skills/ai-regression-testing)
 
 - [fal-ai-media](https://skillsmp.com/creators/affaan-m/ecc/agents-skills-fal-ai-media) — by affaan-m
 	- [GitHub](https://github.com/affaan-m/ECC/tree/main/.agents/skills/fal-ai-media)
@@ -4795,11 +4795,11 @@ AI agent skills (using the open [SKILL.md](https://skillsmp.com) standard) that 
 - [documentation-lookup](https://skillsmp.com/creators/affaan-m/ecc/skills-documentation-lookup) — by affaan-m
 	- [GitHub](https://github.com/affaan-m/ECC/tree/main/skills/documentation-lookup)
 
-- [change-impact](https://skillsmp.com/creators/affaan-m/ecc/pi-core-skills-change-impact) — by affaan-m
-	- [GitHub](https://github.com/affaan-m/ECC/tree/main/pi/core/skills/change-impact)
-
 - [change-impact](https://skillsmp.com/creators/affaan-m/ecc/agents-skills-change-impact) — by affaan-m
 	- [GitHub](https://github.com/affaan-m/ECC/tree/main/.agents/skills/change-impact)
+
+- [change-impact](https://skillsmp.com/creators/affaan-m/ecc/pi-core-skills-change-impact) — by affaan-m
+	- [GitHub](https://github.com/affaan-m/ECC/tree/main/pi/core/skills/change-impact)
 
 - [api-connector-builder](https://skillsmp.com/creators/affaan-m/ecc/docs-ja-jp-skills-api-connector-builder) — by affaan-m
 	- [GitHub](https://github.com/affaan-m/ECC/tree/main/docs/ja-JP/skills/api-connector-builder)
