@@ -3785,9 +3785,6 @@ AI agent skills (using the open [SKILL.md](https://skillsmp.com) standard) that 
 - [paperclip-create-plugin](https://skillsmp.com/creators/paperclipai/paperclip/agents-skills-paperclip-create-plugin) — by paperclipai
 	- [GitHub](https://github.com/paperclipai/paperclip/tree/master/.agents/skills/paperclip-create-plugin)
 
-- [spec-generator](https://skillsmp.com/creators/google-gemini/gemini-cli/tools-caretaker-agent-cloudrun-triage-worker-gemini-skills-spec-generator) — by google-gemini
-	- [GitHub](https://github.com/google-gemini/gemini-cli/tree/main/tools/caretaker-agent/cloudrun/triage-worker/.gemini/skills/spec_generator)
-
 - [brandkit](https://skillsmp.com/creators/nexu-io/open-design/skills-brandkit) — by nexu-io
 	- [GitHub](https://github.com/nexu-io/open-design/tree/main/skills/brandkit)
 
@@ -3802,6 +3799,9 @@ AI agent skills (using the open [SKILL.md](https://skillsmp.com) standard) that 
 
 - [imagegen-frontend-web](https://skillsmp.com/creators/nexu-io/open-design/skills-imagegen-frontend-web) — by nexu-io
 	- [GitHub](https://github.com/nexu-io/open-design/tree/main/skills/imagegen-frontend-web)
+
+- [webgl-pixel-reveal-gallery](https://skillsmp.com/creators/nexu-io/open-design/plugins-official-examples-webgl-pixel-reveal-gallery) — by nexu-io
+	- [GitHub](https://github.com/nexu-io/open-design/tree/main/plugins/_official/examples/webgl-pixel-reveal-gallery)
 
 ### Technical Writing & Documentation
 
@@ -3850,14 +3850,14 @@ AI agent skills (using the open [SKILL.md](https://skillsmp.com) standard) that 
 - [simplified-english](https://skillsmp.com/creators/paperclipai/paperclip/packages-skills-catalog-catalog-optional-content-simplified-english) — by paperclipai
 	- [GitHub](https://github.com/paperclipai/paperclip/tree/master/packages/skills-catalog/catalog/optional/content/simplified-english)
 
-- [critique](https://skillsmp.com/creators/google-gemini/gemini-cli/tools-gemini-cli-bot-gemini-skills-critique) — by google-gemini
-	- [GitHub](https://github.com/google-gemini/gemini-cli/tree/main/tools/gemini-cli-bot/.gemini/skills/critique)
-
 - [replit-deck](https://skillsmp.com/creators/nexu-io/open-design/design-templates-replit-deck) — by nexu-io
 	- [GitHub](https://github.com/nexu-io/open-design/tree/main/design-templates/replit-deck)
 
 - [replit-deck](https://skillsmp.com/creators/nexu-io/open-design/plugins-official-examples-replit-deck) — by nexu-io
 	- [GitHub](https://github.com/nexu-io/open-design/tree/main/plugins/_official/examples/replit-deck)
+
+- [critique](https://skillsmp.com/creators/google-gemini/gemini-cli/tools-gemini-cli-bot-gemini-skills-critique) — by google-gemini
+	- [GitHub](https://github.com/google-gemini/gemini-cli/tree/main/tools/gemini-cli-bot/.gemini/skills/critique)
 
 - [adev-writing-guide](https://skillsmp.com/creators/angular/angular/agent-skills-adev-writing-guide) — by angular
 	- [GitHub](https://github.com/angular/angular/tree/main/.agent/skills/adev-writing-guide)
@@ -4133,9 +4133,6 @@ AI agent skills (using the open [SKILL.md](https://skillsmp.com) standard) that 
 - [frontend-slides](https://skillsmp.com/creators/affaan-m/ecc/skills-frontend-slides) — by affaan-m
 	- [GitHub](https://github.com/affaan-m/ECC/tree/main/skills/frontend-slides)
 
-- [office-pptx](https://skillsmp.com/creators/deepseek-ai/deepseek-harness/packages-skill-skill-office-assets-office-pptx) — by deepseek-ai
-	- [GitHub](https://github.com/deepseek-ai/deepseek-harness/tree/master/packages/skill/skill-office/assets/office-pptx)
-
 - [pptx](https://skillsmp.com/creators/anthropics/skills/skills-pptx) — by anthropics
 	- [GitHub](https://github.com/anthropics/skills/tree/main/skills/pptx)
 
@@ -4180,6 +4177,9 @@ AI agent skills (using the open [SKILL.md](https://skillsmp.com) standard) that 
 
 - [marketing-psychology](https://skillsmp.com/creators/nexu-io/open-design/skills-marketing-psychology) — by nexu-io
 	- [GitHub](https://github.com/nexu-io/open-design/tree/main/skills/marketing-psychology)
+
+- [brandkit](https://skillsmp.com/creators/nexu-io/open-design/skills-brandkit) — by nexu-io
+	- [GitHub](https://github.com/nexu-io/open-design/tree/main/skills/brandkit)
 
 - [data-scraper-agent](https://skillsmp.com/creators/affaan-m/ecc/skills-data-scraper-agent) — by affaan-m
 	- [GitHub](https://github.com/affaan-m/ECC/tree/main/skills/data-scraper-agent)
@@ -4283,6 +4283,9 @@ AI agent skills (using the open [SKILL.md](https://skillsmp.com) standard) that 
 - [events](https://skillsmp.com/creators/coreyhaines31/marketingskills/skills-events) — by coreyhaines31
 	- [GitHub](https://github.com/coreyhaines31/marketingskills/tree/main/skills/events)
 
+- [academic-paper](https://skillsmp.com/creators/imbad0202/academic-research-skills/academic-paper) — by Imbad0202
+	- [GitHub](https://github.com/Imbad0202/academic-research-skills/tree/main/academic-paper)
+
 - [scientific-slides](https://skillsmp.com/creators/k-dense-ai/scientific-agent-skills/skills-scientific-slides) — by K-Dense-AI
 	- [GitHub](https://github.com/K-Dense-AI/scientific-agent-skills/tree/main/skills/scientific-slides)
 
@@ -4292,9 +4295,6 @@ AI agent skills (using the open [SKILL.md](https://skillsmp.com) standard) that 
 - [latex-posters](https://skillsmp.com/creators/k-dense-ai/scientific-agent-skills/skills-latex-posters) — by K-Dense-AI
 	- [GitHub](https://github.com/K-Dense-AI/scientific-agent-skills/tree/main/skills/latex-posters)
 
-- [pptx-posters](https://skillsmp.com/creators/k-dense-ai/scientific-agent-skills/skills-pptx-posters) — by K-Dense-AI
-	- [GitHub](https://github.com/K-Dense-AI/scientific-agent-skills/tree/main/skills/pptx-posters)
-
 ### Community Building
 
 - [n8n-community-pr-readiness-check](https://skillsmp.com/creators/n8n-io/n8n/agents-skills-community-pr-readiness-check) — by n8n-io
@@ -4303,11 +4303,11 @@ AI agent skills (using the open [SKILL.md](https://skillsmp.com) standard) that 
 - [n8n-create-community-node-lint-rule](https://skillsmp.com/creators/n8n-io/n8n/agents-skills-create-community-node-lint-rule) — by n8n-io
 	- [GitHub](https://github.com/n8n-io/n8n/tree/master/.agents/skills/create-community-node-lint-rule)
 
-- [add-community-extension](https://skillsmp.com/creators/github/spec-kit/github-skills-add-community-extension) — by github
-	- [GitHub](https://github.com/github/spec-kit/tree/main/.github/skills/add-community-extension)
-
 - [graphify](https://skillsmp.com/creators/graphify-labs/graphify/graphify) — by Graphify-Labs
 	- [GitHub](https://github.com/Graphify-Labs/graphify/tree/v8/graphify)
+
+- [add-community-extension](https://skillsmp.com/creators/github/spec-kit/github-skills-add-community-extension) — by github
+	- [GitHub](https://github.com/github/spec-kit/tree/main/.github/skills/add-community-extension)
 
 - [community-sweep](https://skillsmp.com/creators/thedotmack/claude-mem/claude-skills-community-sweep) — by thedotmack
 	- [GitHub](https://github.com/thedotmack/claude-mem/tree/main/.claude/skills/community-sweep)
@@ -4399,6 +4399,9 @@ AI agent skills (using the open [SKILL.md](https://skillsmp.com) standard) that 
 - [dotcom-release-marketing](https://skillsmp.com/creators/tldraw/tldraw/skills-dotcom-release-marketing) — by tldraw
 	- [GitHub](https://github.com/tldraw/tldraw/tree/main/skills/dotcom-release-marketing)
 
+- [dotcom-release-clips](https://skillsmp.com/creators/tldraw/tldraw/skills-dotcom-release-clips) — by tldraw
+	- [GitHub](https://github.com/tldraw/tldraw/tree/main/skills/dotcom-release-clips)
+
 - [configure](https://skillsmp.com/creators/anthropics/claude-plugins-official/external-plugins-discord-skills-configure) — by anthropics
 	- [GitHub](https://github.com/anthropics/claude-plugins-official/tree/main/external_plugins/discord/skills/configure)
 
@@ -4407,9 +4410,6 @@ AI agent skills (using the open [SKILL.md](https://skillsmp.com) standard) that 
 
 - [omarchy-contribute](https://skillsmp.com/creators/omacom/omarchy/default-agents-skills-omarchy-contribute) — by omacom
 	- [GitHub](https://github.com/omacom/omarchy/tree/quattro/default/agents/skills/omarchy-contribute)
-
-- [social-publishing](https://skillsmp.com/creators/wshobson/agents/plugins-social-publishing-skills-social-publishing) — by wshobson
-	- [GitHub](https://github.com/wshobson/agents/tree/main/plugins/social-publishing/skills/social-publishing)
 
 ### Code Review & Developer Tools
 
@@ -4846,9 +4846,6 @@ AI agent skills (using the open [SKILL.md](https://skillsmp.com) standard) that 
 - [paperclip-create-plugin](https://skillsmp.com/creators/paperclipai/paperclip/agents-skills-paperclip-create-plugin) — by paperclipai
 	- [GitHub](https://github.com/paperclipai/paperclip/tree/master/.agents/skills/paperclip-create-plugin)
 
-- [spec-generator](https://skillsmp.com/creators/google-gemini/gemini-cli/tools-caretaker-agent-cloudrun-triage-worker-gemini-skills-spec-generator) — by google-gemini
-	- [GitHub](https://github.com/google-gemini/gemini-cli/tree/main/tools/caretaker-agent/cloudrun/triage-worker/.gemini/skills/spec_generator)
-
 - [brandkit](https://skillsmp.com/creators/nexu-io/open-design/skills-brandkit) — by nexu-io
 	- [GitHub](https://github.com/nexu-io/open-design/tree/main/skills/brandkit)
 
@@ -4863,6 +4860,9 @@ AI agent skills (using the open [SKILL.md](https://skillsmp.com) standard) that 
 
 - [imagegen-frontend-web](https://skillsmp.com/creators/nexu-io/open-design/skills-imagegen-frontend-web) — by nexu-io
 	- [GitHub](https://github.com/nexu-io/open-design/tree/main/skills/imagegen-frontend-web)
+
+- [webgl-pixel-reveal-gallery](https://skillsmp.com/creators/nexu-io/open-design/plugins-official-examples-webgl-pixel-reveal-gallery) — by nexu-io
+	- [GitHub](https://github.com/nexu-io/open-design/tree/main/plugins/_official/examples/webgl-pixel-reveal-gallery)
 
 ## Related
 - [DevRel Academy](https://devrelacademy.com) — Interactive platform to browse, search, and filter all these resources
