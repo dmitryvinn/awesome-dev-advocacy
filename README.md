@@ -2898,6 +2898,7 @@ Video channels dedicated to different areas of DevRel:
 - [Personalization API](https://hightouch.com/docs/destinations/personalization-api)
 - [Pexels](https://www.pexels.com)
 - [Platform Orchestrator](https://humanitec.com/products/platform-orchestrator)
+- [Poket Dev](https://poketdev.com)
 - [Port](https://www.getport.io/)
 - [Postman](https://www.postman.com/)
 - [Postman](https://www.postman.com/product/api-documentation/)
