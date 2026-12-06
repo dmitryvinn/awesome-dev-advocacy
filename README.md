@@ -11,7 +11,7 @@
 ## What is Awesome Developer Advocacy?
 This project continues a trend started by [Sindre Sorhus](https://github.com/sindresorhus) where he created a project to list useful resources for various topics: NodeJS, JVM, Networking, etc.
 
-Awesome Developer Advocacy is a curated list of **3465** resources for anyone interested in DevRel. These links aim to help those who are just starting, planning to get involved, or looking to further their skills in the Developer Advocacy field.
+Awesome Developer Advocacy is a curated list of **3464** resources for anyone interested in DevRel. These links aim to help those who are just starting, planning to get involved, or looking to further their skills in the Developer Advocacy field.
 
 # Table of Contents
 -  [Books](#books) (145)
@@ -25,7 +25,7 @@ Awesome Developer Advocacy is a curated list of **3465** resources for anyone in
 -  [Tools & Services](#tools--services) (489)
 -  [Courses & Training](#courses--training) (114)
 -  [Guides & Resources](#guides--resources) (566)
--  [Agent Skills](#agent-skills) (369)
+-  [Agent Skills](#agent-skills) (368)
 -  [Related](#related)
 
 ## Books
@@ -3844,6 +3844,9 @@ AI agent skills (using the open [SKILL.md](https://skillsmp.com) standard) that 
 - [megacave](https://skillsmp.com/creators/juliusbrussee/caveman/skills-megacave) — by JuliusBrussee
 	- [GitHub](https://github.com/JuliusBrussee/caveman/tree/main/skills/megacave)
 
+- [technical-analysis](https://skillsmp.com/creators/tauricresearch/tradingagents/specs-skills-technical-analysis) — by TauricResearch
+	- [GitHub](https://github.com/TauricResearch/TradingAgents/tree/main/specs/skills/technical-analysis)
+
 - [what-the](https://skillsmp.com/creators/thedotmack/claude-mem/plugin-skills-what-the) — by thedotmack
 	- [GitHub](https://github.com/thedotmack/claude-mem/tree/main/plugin/skills/what-the)
 
@@ -3862,8 +3865,8 @@ AI agent skills (using the open [SKILL.md](https://skillsmp.com) standard) that 
 - [adev-writing-guide](https://skillsmp.com/creators/angular/angular/agent-skills-adev-writing-guide) — by angular
 	- [GitHub](https://github.com/angular/angular/tree/main/.agent/skills/adev-writing-guide)
 
-- [research-stocks](https://skillsmp.com/creators/koala73/worldmonitor/public-well-known-agent-skills-research-stocks) — by koala73
-	- [GitHub](https://github.com/koala73/worldmonitor/tree/main/public/.well-known/agent-skills/research-stocks)
+- [perfect-docs](https://skillsmp.com/creators/mattpocock/skills/skills-in-progress-perfect-docs) — by mattpocock
+	- [GitHub](https://github.com/mattpocock/skills/tree/main/skills/in-progress/perfect-docs)
 
 - [documentation-lookup](https://skillsmp.com/creators/affaan-m/ecc/agents-skills-documentation-lookup) — by affaan-m
 	- [GitHub](https://github.com/affaan-m/ECC/tree/main/.agents/skills/documentation-lookup)
@@ -3915,9 +3918,6 @@ AI agent skills (using the open [SKILL.md](https://skillsmp.com) standard) that 
 
 - [academy-guide](https://skillsmp.com/creators/anthropics/skills/skills-academy-guide) — by anthropics
 	- [GitHub](https://github.com/anthropics/skills/tree/main/skills/academy-guide)
-
-- [otel](https://skillsmp.com/creators/microsoft/vscode/github-skills-otel) — by microsoft
-	- [GitHub](https://github.com/microsoft/vscode/tree/main/.github/skills/otel)
 
 - [openai-whisper-api](https://skillsmp.com/creators/openclaw/openclaw/skills-openai-whisper-api) — by openclaw
 	- [GitHub](https://github.com/openclaw/openclaw/tree/main/skills/openai-whisper-api)
@@ -4306,6 +4306,9 @@ AI agent skills (using the open [SKILL.md](https://skillsmp.com) standard) that 
 - [graphify](https://skillsmp.com/creators/graphify-labs/graphify/graphify) — by Graphify-Labs
 	- [GitHub](https://github.com/Graphify-Labs/graphify/tree/v8/graphify)
 
+- [graphify](https://skillsmp.com/creators/graphify-labs/graphify/skills-graphify) — by Graphify-Labs
+	- [GitHub](https://github.com/Graphify-Labs/graphify/tree/v8/skills/graphify)
+
 - [add-community-extension](https://skillsmp.com/creators/github/spec-kit/github-skills-add-community-extension) — by github
 	- [GitHub](https://github.com/github/spec-kit/tree/main/.github/skills/add-community-extension)
 
@@ -4353,9 +4356,6 @@ AI agent skills (using the open [SKILL.md](https://skillsmp.com) standard) that 
 
 - [html-ppt-tech-sharing](https://skillsmp.com/creators/nexu-io/open-design/design-templates-html-ppt-tech-sharing) — by nexu-io
 	- [GitHub](https://github.com/nexu-io/open-design/tree/main/design-templates/html-ppt-tech-sharing)
-
-- [html-ppt-xhs-pastel-card](https://skillsmp.com/creators/nexu-io/open-design/design-templates-html-ppt-xhs-pastel-card) — by nexu-io
-	- [GitHub](https://github.com/nexu-io/open-design/tree/main/design-templates/html-ppt-xhs-pastel-card)
 
 - [discord-user-post](https://skillsmp.com/creators/openclaw/openclaw/agents-skills-discord-user-post) — by openclaw
 	- [GitHub](https://github.com/openclaw/openclaw/tree/main/.agents/skills/discord-user-post)
@@ -4446,6 +4446,9 @@ AI agent skills (using the open [SKILL.md](https://skillsmp.com) standard) that 
 - [codebase-design](https://skillsmp.com/creators/mattpocock/skills/skills-engineering-codebase-design) — by mattpocock
 	- [GitHub](https://github.com/mattpocock/skills/tree/main/skills/engineering/codebase-design)
 
+- [perfect-docs](https://skillsmp.com/creators/mattpocock/skills/skills-in-progress-perfect-docs) — by mattpocock
+	- [GitHub](https://github.com/mattpocock/skills/tree/main/skills/in-progress/perfect-docs)
+
 - [receiving-code-review](https://skillsmp.com/creators/obra/superpowers/skills-receiving-code-review) — by obra
 	- [GitHub](https://github.com/obra/superpowers/tree/main/skills/receiving-code-review)
 
@@ -4470,9 +4473,6 @@ AI agent skills (using the open [SKILL.md](https://skillsmp.com) standard) that 
 - [issue-review](https://skillsmp.com/creators/affaan-m/ecc/skills-issue-review) — by affaan-m
 	- [GitHub](https://github.com/affaan-m/ECC/tree/main/skills/issue-review)
 
-- [frontend-a11y](https://skillsmp.com/creators/affaan-m/ecc/pi-core-skills-frontend-a11y) — by affaan-m
-	- [GitHub](https://github.com/affaan-m/ECC/tree/main/pi/core/skills/frontend-a11y)
-
 - [plankton-code-quality](https://skillsmp.com/creators/affaan-m/ecc/docs-ja-jp-skills-plankton-code-quality) — by affaan-m
 	- [GitHub](https://github.com/affaan-m/ECC/tree/main/docs/ja-JP/skills/plankton-code-quality)
 
@@ -4484,9 +4484,6 @@ AI agent skills (using the open [SKILL.md](https://skillsmp.com) standard) that 
 
 - [codehealth-mcp](https://skillsmp.com/creators/affaan-m/ecc/skills-codehealth-mcp) — by affaan-m
 	- [GitHub](https://github.com/affaan-m/ECC/tree/main/skills/codehealth-mcp)
-
-- [coding-standards](https://skillsmp.com/creators/affaan-m/ecc/agents-skills-coding-standards) — by affaan-m
-	- [GitHub](https://github.com/affaan-m/ECC/tree/main/.agents/skills/coding-standards)
 
 - [scaffold-exercises](https://skillsmp.com/creators/mattpocock/skills/skills-misc-scaffold-exercises) — by mattpocock
 	- [GitHub](https://github.com/mattpocock/skills/tree/main/skills/misc/scaffold-exercises)
