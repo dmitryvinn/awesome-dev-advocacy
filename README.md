@@ -3764,6 +3764,12 @@ AI agent skills (using the open [SKILL.md](https://skillsmp.com) standard) that 
 - [dsh-cua-macos-signing](https://skillsmp.com/creators/deepseek-ai/deepseek-harness/agents-skills-dsh-cua-macos-signing) — by deepseek-ai
 	- [GitHub](https://github.com/deepseek-ai/deepseek-harness/tree/master/.agents/skills/dsh-cua-macos-signing)
 
+- [developer-and-api-motion](https://skillsmp.com/creators/significant-gravitas/autogpt/autogpt-platform-catalog-skills-developer-and-api-motion) — by Significant-Gravitas
+	- [GitHub](https://github.com/Significant-Gravitas/AutoGPT/tree/master/autogpt_platform/catalog/skills/developer-and-api-motion)
+
+- [code-review-quality](https://skillsmp.com/creators/significant-gravitas/autogpt/autogpt-platform-catalog-skills-code-review-quality) — by Significant-Gravitas
+	- [GitHub](https://github.com/Significant-Gravitas/AutoGPT/tree/master/autogpt_platform/catalog/skills/code-review-quality)
+
 - [project-graveyard](https://skillsmp.com/creators/shubhamsaboo/awesome-llm-apps/agent-skills-project-graveyard) — by Shubhamsaboo
 	- [GitHub](https://github.com/Shubhamsaboo/awesome-llm-apps/tree/main/agent_skills/project-graveyard)
 
@@ -3797,12 +3803,6 @@ AI agent skills (using the open [SKILL.md](https://skillsmp.com) standard) that 
 - [ve-terminal-mono](https://skillsmp.com/creators/nexu-io/open-design/plugins-official-examples-ve-terminal-mono) — by nexu-io
 	- [GitHub](https://github.com/nexu-io/open-design/tree/main/plugins/_official/examples/ve-terminal-mono)
 
-- [imagegen-frontend-web](https://skillsmp.com/creators/nexu-io/open-design/skills-imagegen-frontend-web) — by nexu-io
-	- [GitHub](https://github.com/nexu-io/open-design/tree/main/skills/imagegen-frontend-web)
-
-- [webgl-pixel-reveal-gallery](https://skillsmp.com/creators/nexu-io/open-design/plugins-official-examples-webgl-pixel-reveal-gallery) — by nexu-io
-	- [GitHub](https://github.com/nexu-io/open-design/tree/main/plugins/_official/examples/webgl-pixel-reveal-gallery)
-
 ### Technical Writing & Documentation
 
 - [technical-documentation](https://skillsmp.com/creators/openclaw/openclaw/agents-skills-technical-documentation) — by openclaw
@@ -3826,11 +3826,17 @@ AI agent skills (using the open [SKILL.md](https://skillsmp.com) standard) that 
 - [doc-coauthoring](https://skillsmp.com/creators/anthropics/skills/skills-doc-coauthoring) — by anthropics
 	- [GitHub](https://github.com/anthropics/skills/tree/main/skills/doc-coauthoring)
 
+- [technical-diagnostics-with-tools](https://skillsmp.com/creators/significant-gravitas/autogpt/autogpt-platform-catalog-skills-technical-diagnostics-with-tools) — by Significant-Gravitas
+	- [GitHub](https://github.com/Significant-Gravitas/AutoGPT/tree/master/autogpt_platform/catalog/skills/technical-diagnostics-with-tools)
+
 - [insight-error-page](https://skillsmp.com/creators/vercel/next.js/agents-skills-insight-error-page) — by vercel
 	- [GitHub](https://github.com/vercel/next.js/tree/canary/.agents/skills/insight-error-page)
 
 - [write-guide](https://skillsmp.com/creators/vercel/next.js/agents-skills-write-guide) — by vercel
 	- [GitHub](https://github.com/vercel/next.js/tree/canary/.agents/skills/write-guide)
+
+- [technical-analysis](https://skillsmp.com/creators/tauricresearch/tradingagents/specs-skills-technical-analysis) — by TauricResearch
+	- [GitHub](https://github.com/TauricResearch/TradingAgents/tree/main/specs/skills/technical-analysis)
 
 - [caveman](https://skillsmp.com/creators/juliusbrussee/caveman/plugins-caveman-skills-caveman) — by JuliusBrussee
 	- [GitHub](https://github.com/JuliusBrussee/caveman/tree/main/plugins/caveman/skills/caveman)
@@ -3843,9 +3849,6 @@ AI agent skills (using the open [SKILL.md](https://skillsmp.com) standard) that 
 
 - [megacave](https://skillsmp.com/creators/juliusbrussee/caveman/skills-megacave) — by JuliusBrussee
 	- [GitHub](https://github.com/JuliusBrussee/caveman/tree/main/skills/megacave)
-
-- [technical-analysis](https://skillsmp.com/creators/tauricresearch/tradingagents/specs-skills-technical-analysis) — by TauricResearch
-	- [GitHub](https://github.com/TauricResearch/TradingAgents/tree/main/specs/skills/technical-analysis)
 
 - [what-the](https://skillsmp.com/creators/thedotmack/claude-mem/plugin-skills-what-the) — by thedotmack
 	- [GitHub](https://github.com/thedotmack/claude-mem/tree/main/plugin/skills/what-the)
@@ -3861,9 +3864,6 @@ AI agent skills (using the open [SKILL.md](https://skillsmp.com) standard) that 
 
 - [critique](https://skillsmp.com/creators/google-gemini/gemini-cli/tools-gemini-cli-bot-gemini-skills-critique) — by google-gemini
 	- [GitHub](https://github.com/google-gemini/gemini-cli/tree/main/tools/gemini-cli-bot/.gemini/skills/critique)
-
-- [adev-writing-guide](https://skillsmp.com/creators/angular/angular/agent-skills-adev-writing-guide) — by angular
-	- [GitHub](https://github.com/angular/angular/tree/main/.agent/skills/adev-writing-guide)
 
 - [perfect-docs](https://skillsmp.com/creators/mattpocock/skills/skills-in-progress-perfect-docs) — by mattpocock
 	- [GitHub](https://github.com/mattpocock/skills/tree/main/skills/in-progress/perfect-docs)
@@ -4026,6 +4026,12 @@ AI agent skills (using the open [SKILL.md](https://skillsmp.com) standard) that 
 - [article-writing](https://skillsmp.com/creators/affaan-m/ecc/skills-article-writing) — by affaan-m
 	- [GitHub](https://github.com/affaan-m/ECC/tree/main/skills/article-writing)
 
+- [marketing-content-strategy](https://skillsmp.com/creators/significant-gravitas/autogpt/autogpt-platform-catalog-skills-marketing-content-strategy) — by Significant-Gravitas
+	- [GitHub](https://github.com/Significant-Gravitas/AutoGPT/tree/master/autogpt_platform/catalog/skills/marketing-content-strategy)
+
+- [channel-draft-shapes](https://skillsmp.com/creators/significant-gravitas/autogpt/autogpt-platform-catalog-skills-channel-draft-shapes) — by Significant-Gravitas
+	- [GitHub](https://github.com/Significant-Gravitas/AutoGPT/tree/master/autogpt_platform/catalog/skills/channel-draft-shapes)
+
 - [chrome-release-cls](https://skillsmp.com/creators/electron/electron/claude-skills-chrome-release-cls) — by electron
 	- [GitHub](https://github.com/electron/electron/tree/main/.claude/skills/chrome-release-cls)
 
@@ -4070,12 +4076,6 @@ AI agent skills (using the open [SKILL.md](https://skillsmp.com) standard) that 
 
 - [h1](https://skillsmp.com/creators/thedaviddias/front-end-checklist/skills-h1) — by thedaviddias
 	- [GitHub](https://github.com/thedaviddias/Front-End-Checklist/tree/main/skills/h1)
-
-- [quality](https://skillsmp.com/creators/thedaviddias/front-end-checklist/skills-quality) — by thedaviddias
-	- [GitHub](https://github.com/thedaviddias/Front-End-Checklist/tree/main/skills/quality)
-
-- [reading-level](https://skillsmp.com/creators/thedaviddias/front-end-checklist/skills-reading-level) — by thedaviddias
-	- [GitHub](https://github.com/thedaviddias/Front-End-Checklist/tree/main/skills/reading-level)
 
 - [internal-comms](https://skillsmp.com/creators/anthropics/skills/skills-internal-comms) — by anthropics
 	- [GitHub](https://github.com/anthropics/skills/tree/main/skills/internal-comms)
@@ -4136,6 +4136,12 @@ AI agent skills (using the open [SKILL.md](https://skillsmp.com) standard) that 
 - [pptx](https://skillsmp.com/creators/anthropics/skills/skills-pptx) — by anthropics
 	- [GitHub](https://github.com/anthropics/skills/tree/main/skills/pptx)
 
+- [financial-statement-preparation](https://skillsmp.com/creators/significant-gravitas/autogpt/autogpt-platform-catalog-skills-financial-statement-preparation) — by Significant-Gravitas
+	- [GitHub](https://github.com/Significant-Gravitas/AutoGPT/tree/master/autogpt_platform/catalog/skills/financial-statement-preparation)
+
+- [client-proposal-writing](https://skillsmp.com/creators/significant-gravitas/autogpt/autogpt-platform-catalog-skills-client-proposal-writing) — by Significant-Gravitas
+	- [GitHub](https://github.com/Significant-Gravitas/AutoGPT/tree/master/autogpt_platform/catalog/skills/client-proposal-writing)
+
 - [slides](https://skillsmp.com/creators/nextlevelbuilder/ui-ux-pro-max-skill/claude-skills-slides) — by nextlevelbuilder
 	- [GitHub](https://github.com/nextlevelbuilder/ui-ux-pro-max-skill/tree/main/.claude/skills/slides)
 
@@ -4175,12 +4181,6 @@ AI agent skills (using the open [SKILL.md](https://skillsmp.com) standard) that 
 - [after-hours-editorial-template](https://skillsmp.com/creators/nexu-io/open-design/skills-after-hours-editorial-template) — by nexu-io
 	- [GitHub](https://github.com/nexu-io/open-design/tree/main/skills/after-hours-editorial-template)
 
-- [marketing-psychology](https://skillsmp.com/creators/nexu-io/open-design/skills-marketing-psychology) — by nexu-io
-	- [GitHub](https://github.com/nexu-io/open-design/tree/main/skills/marketing-psychology)
-
-- [brandkit](https://skillsmp.com/creators/nexu-io/open-design/skills-brandkit) — by nexu-io
-	- [GitHub](https://github.com/nexu-io/open-design/tree/main/skills/brandkit)
-
 - [data-scraper-agent](https://skillsmp.com/creators/affaan-m/ecc/skills-data-scraper-agent) — by affaan-m
 	- [GitHub](https://github.com/affaan-m/ECC/tree/main/skills/data-scraper-agent)
 
@@ -4217,6 +4217,21 @@ AI agent skills (using the open [SKILL.md](https://skillsmp.com) standard) that 
 - [n8n-public-api](https://skillsmp.com/creators/n8n-io/n8n/agents-skills-public-api) — by n8n-io
 	- [GitHub](https://github.com/n8n-io/n8n/tree/master/.agents/skills/public-api)
 
+- [public-relations](https://skillsmp.com/creators/significant-gravitas/autogpt/autogpt-platform-catalog-skills-public-relations) — by Significant-Gravitas
+	- [GitHub](https://github.com/Significant-Gravitas/AutoGPT/tree/master/autogpt_platform/catalog/skills/public-relations)
+
+- [social-and-community-support](https://skillsmp.com/creators/significant-gravitas/autogpt/autogpt-platform-catalog-skills-social-and-community-support) — by Significant-Gravitas
+	- [GitHub](https://github.com/Significant-Gravitas/AutoGPT/tree/master/autogpt_platform/catalog/skills/social-and-community-support)
+
+- [draft-a-first-touch](https://skillsmp.com/creators/significant-gravitas/autogpt/autogpt-platform-catalog-skills-draft-a-first-touch) — by Significant-Gravitas
+	- [GitHub](https://github.com/Significant-Gravitas/AutoGPT/tree/master/autogpt_platform/catalog/skills/draft-a-first-touch)
+
+- [live-channel-queue-operations](https://skillsmp.com/creators/significant-gravitas/autogpt/autogpt-platform-catalog-skills-live-channel-queue-operations) — by Significant-Gravitas
+	- [GitHub](https://github.com/Significant-Gravitas/AutoGPT/tree/master/autogpt_platform/catalog/skills/live-channel-queue-operations)
+
+- [social-media-management](https://skillsmp.com/creators/significant-gravitas/autogpt/autogpt-platform-catalog-skills-social-media-management) — by Significant-Gravitas
+	- [GitHub](https://github.com/Significant-Gravitas/AutoGPT/tree/master/autogpt_platform/catalog/skills/social-media-management)
+
 - [scope-creep-detector](https://skillsmp.com/creators/shubhamsaboo/awesome-llm-apps/agent-skills-scope-creep-detector) — by Shubhamsaboo
 	- [GitHub](https://github.com/Shubhamsaboo/awesome-llm-apps/tree/main/agent_skills/scope-creep-detector)
 
@@ -4225,21 +4240,6 @@ AI agent skills (using the open [SKILL.md](https://skillsmp.com) standard) that 
 
 - [documentation-and-adrs](https://skillsmp.com/creators/addyosmani/agent-skills/skills-documentation-and-adrs) — by addyosmani
 	- [GitHub](https://github.com/addyosmani/agent-skills/tree/main/skills/documentation-and-adrs)
-
-- [pm-the-docs](https://skillsmp.com/creators/supabase/supabase/agents-skills-pm-the-docs) — by supabase
-	- [GitHub](https://github.com/supabase/supabase/tree/master/.agents/skills/pm-the-docs)
-
-- [html-ppt-zhangzara-peoples-platform](https://skillsmp.com/creators/nexu-io/open-design/design-templates-html-ppt-zhangzara-peoples-platform) — by nexu-io
-	- [GitHub](https://github.com/nexu-io/open-design/tree/main/design-templates/html-ppt-zhangzara-peoples-platform)
-
-- [html-ppt-zhangzara-peoples-platform](https://skillsmp.com/creators/nexu-io/open-design/plugins-official-examples-html-ppt-zhangzara-peoples-platform) — by nexu-io
-	- [GitHub](https://github.com/nexu-io/open-design/tree/main/plugins/_official/examples/html-ppt-zhangzara-peoples-platform)
-
-- [x-research](https://skillsmp.com/creators/nexu-io/open-design/design-templates-x-research) — by nexu-io
-	- [GitHub](https://github.com/nexu-io/open-design/tree/main/design-templates/x-research)
-
-- [x-research](https://skillsmp.com/creators/nexu-io/open-design/plugins-official-examples-x-research) — by nexu-io
-	- [GitHub](https://github.com/nexu-io/open-design/tree/main/plugins/_official/examples/x-research)
 
 - [continuous-learning-v2](https://skillsmp.com/creators/affaan-m/ecc/docs-zh-tw-skills-continuous-learning-v2) — by affaan-m
 	- [GitHub](https://github.com/affaan-m/ECC/tree/main/docs/zh-TW/skills/continuous-learning-v2)
@@ -4258,6 +4258,15 @@ AI agent skills (using the open [SKILL.md](https://skillsmp.com) standard) that 
 
 - [santa-method](https://skillsmp.com/creators/affaan-m/ecc/skills-santa-method) — by affaan-m
 	- [GitHub](https://github.com/affaan-m/ECC/tree/main/skills/santa-method)
+
+- [pull-request-review](https://skillsmp.com/creators/significant-gravitas/autogpt/autogpt-platform-catalog-skills-pull-request-review) — by Significant-Gravitas
+	- [GitHub](https://github.com/Significant-Gravitas/AutoGPT/tree/master/autogpt_platform/catalog/skills/pull-request-review)
+
+- [multi-source-research-synthesis](https://skillsmp.com/creators/significant-gravitas/autogpt/autogpt-platform-catalog-skills-multi-source-research-synthesis) — by Significant-Gravitas
+	- [GitHub](https://github.com/Significant-Gravitas/AutoGPT/tree/master/autogpt_platform/catalog/skills/multi-source-research-synthesis)
+
+- [product-roadmap-and-prioritization](https://skillsmp.com/creators/significant-gravitas/autogpt/autogpt-platform-catalog-skills-product-roadmap-and-prioritization) — by Significant-Gravitas
+	- [GitHub](https://github.com/Significant-Gravitas/AutoGPT/tree/master/autogpt_platform/catalog/skills/product-roadmap-and-prioritization)
 
 - [sandbox-bench](https://skillsmp.com/creators/vercel/next.js/agents-skills-sandbox-bench) — by vercel
 	- [GitHub](https://github.com/vercel/next.js/tree/canary/.agents/skills/sandbox-bench)
@@ -4286,15 +4295,6 @@ AI agent skills (using the open [SKILL.md](https://skillsmp.com) standard) that 
 - [academic-paper](https://skillsmp.com/creators/imbad0202/academic-research-skills/academic-paper) — by Imbad0202
 	- [GitHub](https://github.com/Imbad0202/academic-research-skills/tree/main/academic-paper)
 
-- [scientific-slides](https://skillsmp.com/creators/k-dense-ai/scientific-agent-skills/skills-scientific-slides) — by K-Dense-AI
-	- [GitHub](https://github.com/K-Dense-AI/scientific-agent-skills/tree/main/skills/scientific-slides)
-
-- [venue-templates](https://skillsmp.com/creators/k-dense-ai/scientific-agent-skills/skills-venue-templates) — by K-Dense-AI
-	- [GitHub](https://github.com/K-Dense-AI/scientific-agent-skills/tree/main/skills/venue-templates)
-
-- [latex-posters](https://skillsmp.com/creators/k-dense-ai/scientific-agent-skills/skills-latex-posters) — by K-Dense-AI
-	- [GitHub](https://github.com/K-Dense-AI/scientific-agent-skills/tree/main/skills/latex-posters)
-
 ### Community Building
 
 - [n8n-community-pr-readiness-check](https://skillsmp.com/creators/n8n-io/n8n/agents-skills-community-pr-readiness-check) — by n8n-io
@@ -4302,6 +4302,12 @@ AI agent skills (using the open [SKILL.md](https://skillsmp.com) standard) that 
 
 - [n8n-create-community-node-lint-rule](https://skillsmp.com/creators/n8n-io/n8n/agents-skills-create-community-node-lint-rule) — by n8n-io
 	- [GitHub](https://github.com/n8n-io/n8n/tree/master/.agents/skills/create-community-node-lint-rule)
+
+- [social-and-community-support](https://skillsmp.com/creators/significant-gravitas/autogpt/autogpt-platform-catalog-skills-social-and-community-support) — by Significant-Gravitas
+	- [GitHub](https://github.com/Significant-Gravitas/AutoGPT/tree/master/autogpt_platform/catalog/skills/social-and-community-support)
+
+- [customer-insight-research](https://skillsmp.com/creators/significant-gravitas/autogpt/autogpt-platform-catalog-skills-customer-insight-research) — by Significant-Gravitas
+	- [GitHub](https://github.com/Significant-Gravitas/AutoGPT/tree/master/autogpt_platform/catalog/skills/customer-insight-research)
 
 - [graphify](https://skillsmp.com/creators/graphify-labs/graphify/graphify) — by Graphify-Labs
 	- [GitHub](https://github.com/Graphify-Labs/graphify/tree/v8/graphify)
@@ -4351,12 +4357,6 @@ AI agent skills (using the open [SKILL.md](https://skillsmp.com) standard) that 
 - [od-plugin-contribute-open-design](https://skillsmp.com/creators/nexu-io/open-design/plugins-official-examples-od-plugin-contribute-open-design) — by nexu-io
 	- [GitHub](https://github.com/nexu-io/open-design/tree/main/plugins/_official/examples/od-plugin-contribute-open-design)
 
-- [html-ppt-presenter-mode](https://skillsmp.com/creators/nexu-io/open-design/design-templates-html-ppt-presenter-mode-reveal) — by nexu-io
-	- [GitHub](https://github.com/nexu-io/open-design/tree/main/design-templates/html-ppt-presenter-mode-reveal)
-
-- [html-ppt-tech-sharing](https://skillsmp.com/creators/nexu-io/open-design/design-templates-html-ppt-tech-sharing) — by nexu-io
-	- [GitHub](https://github.com/nexu-io/open-design/tree/main/design-templates/html-ppt-tech-sharing)
-
 - [discord-user-post](https://skillsmp.com/creators/openclaw/openclaw/agents-skills-discord-user-post) — by openclaw
 	- [GitHub](https://github.com/openclaw/openclaw/tree/main/.agents/skills/discord-user-post)
 
@@ -4384,6 +4384,12 @@ AI agent skills (using the open [SKILL.md](https://skillsmp.com) standard) that 
 - [agent-testing-bot](https://skillsmp.com/creators/lobehub/lobehub/agents-skills-agent-testing-bot) — by lobehub
 	- [GitHub](https://github.com/lobehub/lobehub/tree/canary/.agents/skills/agent-testing-bot)
 
+- [agent-testing-bot](https://skillsmp.com/creators/lobehub/lobe-chat/agents-skills-agent-testing-bot) — by lobehub
+	- [GitHub](https://github.com/lobehub/lobe-chat/tree/canary/.agents/skills/agent-testing-bot)
+
+- [chat-sdk](https://skillsmp.com/creators/lobehub/lobe-chat/agents-skills-chat-sdk) — by lobehub
+	- [GitHub](https://github.com/lobehub/lobe-chat/tree/canary/.agents/skills/chat-sdk)
+
 - [community-marketing](https://skillsmp.com/creators/coreyhaines31/marketingskills/skills-community-marketing) — by coreyhaines31
 	- [GitHub](https://github.com/coreyhaines31/marketingskills/tree/main/skills/community-marketing)
 
@@ -4404,12 +4410,6 @@ AI agent skills (using the open [SKILL.md](https://skillsmp.com) standard) that 
 
 - [configure](https://skillsmp.com/creators/anthropics/claude-plugins-official/external-plugins-discord-skills-configure) — by anthropics
 	- [GitHub](https://github.com/anthropics/claude-plugins-official/tree/main/external_plugins/discord/skills/configure)
-
-- [access](https://skillsmp.com/creators/anthropics/claude-plugins-official/external-plugins-discord-skills-access) — by anthropics
-	- [GitHub](https://github.com/anthropics/claude-plugins-official/tree/main/external_plugins/discord/skills/access)
-
-- [omarchy-contribute](https://skillsmp.com/creators/omacom/omarchy/default-agents-skills-omarchy-contribute) — by omacom
-	- [GitHub](https://github.com/omacom/omarchy/tree/quattro/default/agents/skills/omarchy-contribute)
 
 ### Code Review & Developer Tools
 
@@ -4518,6 +4518,12 @@ AI agent skills (using the open [SKILL.md](https://skillsmp.com) standard) that 
 - [product-price-monitor](https://skillsmp.com/creators/nousresearch/hermes-agent/skills-productivity-product-price-monitor) — by NousResearch
 	- [GitHub](https://github.com/NousResearch/hermes-agent/tree/main/skills/productivity/product-price-monitor)
 
+- [run-hyperscaler-marketplace-co-sell](https://skillsmp.com/creators/significant-gravitas/autogpt/autogpt-platform-catalog-skills-run-hyperscaler-marketplace-co-sell) — by Significant-Gravitas
+	- [GitHub](https://github.com/Significant-Gravitas/AutoGPT/tree/master/autogpt_platform/catalog/skills/run-hyperscaler-marketplace-co-sell)
+
+- [marketplace-partner-revenue-growth](https://skillsmp.com/creators/significant-gravitas/autogpt/autogpt-platform-catalog-skills-marketplace-partner-revenue-growth) — by Significant-Gravitas
+	- [GitHub](https://github.com/Significant-Gravitas/AutoGPT/tree/master/autogpt_platform/catalog/skills/marketplace-partner-revenue-growth)
+
 - [next-rspack](https://skillsmp.com/creators/vercel/next.js/agents-skills-next-rspack) — by vercel
 	- [GitHub](https://github.com/vercel/next.js/tree/canary/.agents/skills/next-rspack)
 
@@ -4535,12 +4541,6 @@ AI agent skills (using the open [SKILL.md](https://skillsmp.com) standard) that 
 
 - [text-to-speech](https://skillsmp.com/creators/openmontageinc/openmontage/claude-skills-text-to-speech) — by OpenMontageInc
 	- [GitHub](https://github.com/OpenMontageInc/OpenMontage/tree/main/.claude/skills/text-to-speech)
-
-- [learn-reverse-engineering](https://skillsmp.com/creators/rohitg00/ai-engineering-from-scratch/claude-skills-learn-reverse-engineering) — by rohitg00
-	- [GitHub](https://github.com/rohitg00/ai-engineering-from-scratch/tree/main/.claude/skills/learn-reverse-engineering)
-
-- [write-manual](https://skillsmp.com/creators/rohitg00/ai-engineering-from-scratch/claude-skills-write-manual) — by rohitg00
-	- [GitHub](https://github.com/rohitg00/ai-engineering-from-scratch/tree/main/.claude/skills/write-manual)
 
 ### AI & LLM Tools
 
@@ -4822,6 +4822,12 @@ AI agent skills (using the open [SKILL.md](https://skillsmp.com) standard) that 
 - [dsh-cua-macos-signing](https://skillsmp.com/creators/deepseek-ai/deepseek-harness/agents-skills-dsh-cua-macos-signing) — by deepseek-ai
 	- [GitHub](https://github.com/deepseek-ai/deepseek-harness/tree/master/.agents/skills/dsh-cua-macos-signing)
 
+- [developer-and-api-motion](https://skillsmp.com/creators/significant-gravitas/autogpt/autogpt-platform-catalog-skills-developer-and-api-motion) — by Significant-Gravitas
+	- [GitHub](https://github.com/Significant-Gravitas/AutoGPT/tree/master/autogpt_platform/catalog/skills/developer-and-api-motion)
+
+- [code-review-quality](https://skillsmp.com/creators/significant-gravitas/autogpt/autogpt-platform-catalog-skills-code-review-quality) — by Significant-Gravitas
+	- [GitHub](https://github.com/Significant-Gravitas/AutoGPT/tree/master/autogpt_platform/catalog/skills/code-review-quality)
+
 - [project-graveyard](https://skillsmp.com/creators/shubhamsaboo/awesome-llm-apps/agent-skills-project-graveyard) — by Shubhamsaboo
 	- [GitHub](https://github.com/Shubhamsaboo/awesome-llm-apps/tree/main/agent_skills/project-graveyard)
 
@@ -4854,12 +4860,6 @@ AI agent skills (using the open [SKILL.md](https://skillsmp.com) standard) that 
 
 - [ve-terminal-mono](https://skillsmp.com/creators/nexu-io/open-design/plugins-official-examples-ve-terminal-mono) — by nexu-io
 	- [GitHub](https://github.com/nexu-io/open-design/tree/main/plugins/_official/examples/ve-terminal-mono)
-
-- [imagegen-frontend-web](https://skillsmp.com/creators/nexu-io/open-design/skills-imagegen-frontend-web) — by nexu-io
-	- [GitHub](https://github.com/nexu-io/open-design/tree/main/skills/imagegen-frontend-web)
-
-- [webgl-pixel-reveal-gallery](https://skillsmp.com/creators/nexu-io/open-design/plugins-official-examples-webgl-pixel-reveal-gallery) — by nexu-io
-	- [GitHub](https://github.com/nexu-io/open-design/tree/main/plugins/_official/examples/webgl-pixel-reveal-gallery)
 
 ## Related
 - [DevRel Academy](https://devrelacademy.com) — Interactive platform to browse, search, and filter all these resources
