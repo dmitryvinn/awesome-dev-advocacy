@@ -2846,6 +2846,7 @@ Video channels dedicated to different areas of DevRel:
 - [Lovable](https://lovable.dev/)
 - [Luma](https://lu.ma)
 - [MadCap Flare](https://www.madcapsoftware.com/products/flare/)
+- [Magic Hour](https://magichour.ai/)
 - [Make My Persona - Free AI Buyer Persona Template Generator (2026)](https://www.hubspot.com/make-my-persona)
 - [markdownlint](https://github.com/markdownlint/markdownlint)
 - [Medical AI API - Dr7.ai](https://dr7.ai/access-api)
