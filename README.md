@@ -11,7 +11,7 @@
 ## What is Awesome Developer Advocacy?
 This project continues a trend started by [Sindre Sorhus](https://github.com/sindresorhus) where he created a project to list useful resources for various topics: NodeJS, JVM, Networking, etc.
 
-Awesome Developer Advocacy is a curated list of **3464** resources for anyone interested in DevRel. These links aim to help those who are just starting, planning to get involved, or looking to further their skills in the Developer Advocacy field.
+Awesome Developer Advocacy is a curated list of **3463** resources for anyone interested in DevRel. These links aim to help those who are just starting, planning to get involved, or looking to further their skills in the Developer Advocacy field.
 
 # Table of Contents
 -  [Books](#books) (145)
@@ -25,7 +25,7 @@ Awesome Developer Advocacy is a curated list of **3464** resources for anyone in
 -  [Tools & Services](#tools--services) (489)
 -  [Courses & Training](#courses--training) (114)
 -  [Guides & Resources](#guides--resources) (566)
--  [Agent Skills](#agent-skills) (368)
+-  [Agent Skills](#agent-skills) (367)
 -  [Related](#related)
 
 ## Books
@@ -3835,9 +3835,6 @@ AI agent skills (using the open [SKILL.md](https://skillsmp.com) standard) that 
 - [write-guide](https://skillsmp.com/creators/vercel/next.js/agents-skills-write-guide) — by vercel
 	- [GitHub](https://github.com/vercel/next.js/tree/canary/.agents/skills/write-guide)
 
-- [technical-analysis](https://skillsmp.com/creators/tauricresearch/tradingagents/specs-skills-technical-analysis) — by TauricResearch
-	- [GitHub](https://github.com/TauricResearch/TradingAgents/tree/main/specs/skills/technical-analysis)
-
 - [caveman](https://skillsmp.com/creators/juliusbrussee/caveman/plugins-caveman-skills-caveman) — by JuliusBrussee
 	- [GitHub](https://github.com/JuliusBrussee/caveman/tree/main/plugins/caveman/skills/caveman)
 
@@ -3849,6 +3846,9 @@ AI agent skills (using the open [SKILL.md](https://skillsmp.com) standard) that 
 
 - [megacave](https://skillsmp.com/creators/juliusbrussee/caveman/skills-megacave) — by JuliusBrussee
 	- [GitHub](https://github.com/JuliusBrussee/caveman/tree/main/skills/megacave)
+
+- [technical-analysis](https://skillsmp.com/creators/tauricresearch/tradingagents/specs-skills-technical-analysis) — by TauricResearch
+	- [GitHub](https://github.com/TauricResearch/TradingAgents/tree/main/specs/skills/technical-analysis)
 
 - [what-the](https://skillsmp.com/creators/thedotmack/claude-mem/plugin-skills-what-the) — by thedotmack
 	- [GitHub](https://github.com/thedotmack/claude-mem/tree/main/plugin/skills/what-the)
@@ -3975,6 +3975,9 @@ AI agent skills (using the open [SKILL.md](https://skillsmp.com) standard) that 
 - [taskflow](https://skillsmp.com/creators/openclaw/openclaw/skills-taskflow) — by openclaw
 	- [GitHub](https://github.com/openclaw/openclaw/tree/main/skills/taskflow)
 
+- [ea](https://skillsmp.com/creators/mattpocock/skills/skills-in-progress-ea) — by mattpocock
+	- [GitHub](https://github.com/mattpocock/skills/tree/main/skills/in-progress/ea)
+
 - [living-docs-governance](https://skillsmp.com/creators/affaan-m/ecc/pi-core-skills-living-docs-governance) — by affaan-m
 	- [GitHub](https://github.com/affaan-m/ECC/tree/main/pi/core/skills/living-docs-governance)
 
@@ -4016,9 +4019,6 @@ AI agent skills (using the open [SKILL.md](https://skillsmp.com) standard) that 
 
 - [article-writing](https://skillsmp.com/creators/affaan-m/ecc/agents-skills-article-writing) — by affaan-m
 	- [GitHub](https://github.com/affaan-m/ECC/tree/main/.agents/skills/article-writing)
-
-- [brand-voice](https://skillsmp.com/creators/affaan-m/ecc/agents-skills-brand-voice) — by affaan-m
-	- [GitHub](https://github.com/affaan-m/ECC/tree/main/.agents/skills/brand-voice)
 
 - [article-writing](https://skillsmp.com/creators/affaan-m/ecc/cursor-skills-article-writing) — by affaan-m
 	- [GitHub](https://github.com/affaan-m/ECC/tree/main/.cursor/skills/article-writing)
@@ -4211,6 +4211,9 @@ AI agent skills (using the open [SKILL.md](https://skillsmp.com) standard) that 
 - [osint-investigation](https://skillsmp.com/creators/affaan-m/ecc/skills-osint-investigation) — by affaan-m
 	- [GitHub](https://github.com/affaan-m/ECC/tree/main/skills/osint-investigation)
 
+- [dsh-public-content-check](https://skillsmp.com/creators/deepseek-ai/deepseek-harness/agents-skills-dsh-public-content-check) — by deepseek-ai
+	- [GitHub](https://github.com/deepseek-ai/deepseek-harness/tree/master/.agents/skills/dsh-public-content-check)
+
 - [osint-investigation](https://skillsmp.com/creators/nousresearch/hermes-agent/optional-skills-research-osint-investigation) — by NousResearch
 	- [GitHub](https://github.com/NousResearch/hermes-agent/tree/main/optional-skills/research/osint-investigation)
 
@@ -4237,9 +4240,6 @@ AI agent skills (using the open [SKILL.md](https://skillsmp.com) standard) that 
 
 - [api-and-interface-design](https://skillsmp.com/creators/addyosmani/agent-skills/skills-api-and-interface-design) — by addyosmani
 	- [GitHub](https://github.com/addyosmani/agent-skills/tree/main/skills/api-and-interface-design)
-
-- [documentation-and-adrs](https://skillsmp.com/creators/addyosmani/agent-skills/skills-documentation-and-adrs) — by addyosmani
-	- [GitHub](https://github.com/addyosmani/agent-skills/tree/main/skills/documentation-and-adrs)
 
 - [continuous-learning-v2](https://skillsmp.com/creators/affaan-m/ecc/docs-zh-tw-skills-continuous-learning-v2) — by affaan-m
 	- [GitHub](https://github.com/affaan-m/ECC/tree/main/docs/zh-TW/skills/continuous-learning-v2)
@@ -4416,6 +4416,9 @@ AI agent skills (using the open [SKILL.md](https://skillsmp.com) standard) that 
 - [reverse-engineer-anything](https://skillsmp.com/creators/morluto/rea/agents-skills-reverse-engineer-anything) — by morluto
 	- [GitHub](https://github.com/morluto/rea/tree/main/.agents/skills/reverse-engineer-anything)
 
+- [reverse-engineer-anything](https://skillsmp.com/creators/morluto/rea/cursor-plugin-skills-reverse-engineer-anything) — by morluto
+	- [GitHub](https://github.com/morluto/rea/tree/main/.cursor-plugin/skills/reverse-engineer-anything)
+
 - [autoreview](https://skillsmp.com/creators/openclaw/openclaw/agents-skills-autoreview) — by openclaw
 	- [GitHub](https://github.com/openclaw/openclaw/tree/main/.agents/skills/autoreview)
 
@@ -4470,9 +4473,6 @@ AI agent skills (using the open [SKILL.md](https://skillsmp.com) standard) that 
 - [flutter-dart-code-review](https://skillsmp.com/creators/affaan-m/ecc/pi-core-skills-flutter-dart-code-review) — by affaan-m
 	- [GitHub](https://github.com/affaan-m/ECC/tree/main/pi/core/skills/flutter-dart-code-review)
 
-- [issue-review](https://skillsmp.com/creators/affaan-m/ecc/skills-issue-review) — by affaan-m
-	- [GitHub](https://github.com/affaan-m/ECC/tree/main/skills/issue-review)
-
 - [plankton-code-quality](https://skillsmp.com/creators/affaan-m/ecc/docs-ja-jp-skills-plankton-code-quality) — by affaan-m
 	- [GitHub](https://github.com/affaan-m/ECC/tree/main/docs/ja-JP/skills/plankton-code-quality)
 
@@ -4481,9 +4481,6 @@ AI agent skills (using the open [SKILL.md](https://skillsmp.com) standard) that 
 
 - [plankton-code-quality](https://skillsmp.com/creators/affaan-m/ecc/skills-plankton-code-quality) — by affaan-m
 	- [GitHub](https://github.com/affaan-m/ECC/tree/main/skills/plankton-code-quality)
-
-- [codehealth-mcp](https://skillsmp.com/creators/affaan-m/ecc/skills-codehealth-mcp) — by affaan-m
-	- [GitHub](https://github.com/affaan-m/ECC/tree/main/skills/codehealth-mcp)
 
 - [scaffold-exercises](https://skillsmp.com/creators/mattpocock/skills/skills-misc-scaffold-exercises) — by mattpocock
 	- [GitHub](https://github.com/mattpocock/skills/tree/main/skills/misc/scaffold-exercises)
