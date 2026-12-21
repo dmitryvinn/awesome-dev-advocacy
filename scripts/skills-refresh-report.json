@@ -1,6 +1,8 @@
 {
-  "timestamp": "2026-12-20T11:32:08.746Z",
-  "totalSkills": 367,
-  "newSkillsAdded": 3,
+  "mode": "normalize-existing",
+  "totalSkills": 99,
+  "skillsRemovedDuringNormalization": 0,
+  "filteredExistingSkills": 0,
+  "reviewCandidates": [],
   "categoriesProcessed": 8
 }

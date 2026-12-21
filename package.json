@@ -1,0 +1,19 @@
+{
+  "name": "awesome-dev-advocacy",
+  "private": true,
+  "license": "CC0-1.0",
+  "scripts": {
+    "check": "node scripts/validate-readme.mjs && node --test scripts/*.test.mjs && node scripts/lint-awesome.mjs",
+    "lint:awesome": "node scripts/lint-awesome.mjs",
+    "precommit": "pnpm check && git diff --cached --check -- .",
+    "test": "node --test scripts/*.test.mjs",
+    "validate:readme": "node scripts/validate-readme.mjs"
+  },
+  "devDependencies": {
+    "awesome-lint": "2.2.1"
+  },
+  "engines": {
+    "node": ">=22.12 <23"
+  },
+  "packageManager": "pnpm@10.34.5"
+}
