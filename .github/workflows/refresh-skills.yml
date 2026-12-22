@@ -2,59 +2,96 @@ name: Refresh Agent Skills
 
 on:
   schedule:
-    - cron: '0 6 * * 0'   # Weekly — Sunday 06:00 UTC
+    - cron: "37 6 * * 0" # Weekly — Sunday 06:37 UTC
   workflow_dispatch:
+
+concurrency:
+  group: refresh-agent-skills
+  cancel-in-progress: false
 
 jobs:
   refresh-skills:
-    runs-on: ubuntu-latest
+    runs-on: ubuntu-24.04
+    if: github.ref == 'refs/heads/main'
     timeout-minutes: 15
     permissions:
       contents: write
+      pull-requests: write
     steps:
       - name: Checkout (full history)
-        uses: actions/checkout@v4
+        uses: actions/checkout@3d3c42e5aac5ba805825da76410c181273ba90b1 # v7.0.1
         with:
           fetch-depth: 0
-          token: ${{ secrets.GH_PAT || github.token }}
+          persist-credentials: false
+
+      - name: Setup pnpm
+        uses: pnpm/action-setup@73e46992e05b19abd31f2f3c20e0e7370d762115 # v6.1.1
 
       - name: Setup Node.js
-        uses: actions/setup-node@v4
+        uses: actions/setup-node@8fccf151e3ba8038c300f83b40c8fd1e94f9c5ce # v7.2.0
         with:
-          node-version: '22'
+          node-version-file: .nvmrc
+          cache: pnpm
+
+      - name: Validate the current catalog before discovery
+        run: node scripts/validate-readme.mjs
+
+      - name: Install validation tooling
+        run: pnpm install --frozen-lockfile --ignore-scripts
 
       - name: Refresh skills from SkillsMP API
         env:
           SKILLSMP_API_KEY: ${{ secrets.SKILLSMP_API_KEY }}
         run: node scripts/refresh-skills.mjs
 
-      - name: Check for changes
-        id: changes
+      # Preserve the exact API report before reconciling the review branch.
+      - name: Upload refresh report
+        uses: actions/upload-artifact@cf430e030ddbb5b0abf93d22962f4752f3646cd9 # v7.0.2
+        with:
+          name: skills-refresh-${{ github.run_id }}-${{ github.run_attempt }}
+          path: scripts/skills-refresh-report.json
+          if-no-files-found: error
+          retention-days: 30
+
+      - name: Validate generated README
+        run: pnpm check
+
+      - name: Summarize the refresh and keep only substantive report changes
+        id: summary
+        shell: bash
         run: |
-          if git diff --quiet README.md; then
-            echo "changed=false" >> "$GITHUB_OUTPUT"
-            echo "No skill changes detected"
-          else
-            echo "changed=true" >> "$GITHUB_OUTPUT"
-            echo "Changes detected:"
-            git diff --stat README.md
+          report=scripts/skills-refresh-report.json
+          total=$(jq -er '.totalSkills | numbers' "$report")
+          candidates=$(jq -er '.reviewCandidates | arrays | length' "$report")
+          printf 'total=%s\ncandidates=%s\n' "$total" "$candidates" >> "$GITHUB_OUTPUT"
+
+          # Local normalization and API discovery use different mode labels.
+          # Ignore that label and legacy timestamps, but retain candidate edits.
+          if git show "HEAD:$report" | jq -se '
+            map(del(.mode, .timestamp)) | length == 2 and .[0] == .[1]
+          ' - "$report" >/dev/null; then
+            git restore -- "$report"
           fi
 
-      - name: Commit and push
-        if: steps.changes.outputs.changed == 'true'
-        run: |
-          git config user.name  "github-actions[bot]"
-          git config user.email "github-actions[bot]@users.noreply.github.com"
-          TOTAL=$(jq -r '.totalSkills' scripts/skills-refresh-report.json)
-          NEW=$(jq -r '.newSkillsAdded' scripts/skills-refresh-report.json)
-          git add README.md scripts/skills-refresh-report.json
-          git commit -m "chore(skills): refresh Agent Skills — ${TOTAL} total, ${NEW} new"
-          git push
-
-      - name: Upload refresh report
-        if: always()
-        uses: actions/upload-artifact@v4
+      # Still reconcile an obsolete review branch when the diff disappears.
+      - name: Open or update review pull request
+        uses: peter-evans/create-pull-request@197560e40247a4a511e4a792e6dbcfbcabd37b03 # v8.1.4
         with:
-          name: skills-refresh-${{ github.run_id }}
-          path: scripts/skills-refresh-report.json
-          retention-days: 30
+          token: ${{ secrets.GH_PAT || github.token }}
+          base: main
+          branch: automation/refresh-agent-skills
+          delete-branch: true
+          add-paths: |
+            README.md
+            scripts/skills-refresh-report.json
+          commit-message: >-
+            chore(skills): refresh Agent Skills —
+            ${{ steps.summary.outputs.total }} approved,
+            ${{ steps.summary.outputs.candidates }} candidates
+          title: >-
+            chore(skills): review ${{ steps.summary.outputs.candidates }} Agent Skill candidates
+          body: |
+            Automated SkillsMP refresh. Unreviewed results are recorded in the report and are not added to README automatically.
+
+            - Total skills after deduplication: ${{ steps.summary.outputs.total }}
+            - Unreviewed candidates: ${{ steps.summary.outputs.candidates }}

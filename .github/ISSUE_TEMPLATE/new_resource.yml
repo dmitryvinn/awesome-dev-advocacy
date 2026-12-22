@@ -1,0 +1,56 @@
+name: Suggest a resource
+description: Propose a high-quality DevRel resource for the curated list.
+title: "[Resource]: "
+body:
+  - type: input
+    id: title
+    attributes:
+      label: Resource title
+      description: Use the title shown by the original publisher.
+    validations:
+      required: true
+  - type: input
+    id: url
+    attributes:
+      label: Canonical URL
+      description: Use a direct HTTPS URL without tracking parameters or a URL shortener.
+      placeholder: https://example.com/resource
+    validations:
+      required: true
+  - type: dropdown
+    id: section
+    attributes:
+      label: Suggested section
+      options:
+        - Books
+        - Conferences
+        - Blogs
+        - Videos
+        - Newsletters
+        - Podcasts
+        - Community Reports
+        - Communities
+        - Tools & Services
+        - Courses & Training
+        - Guides & Resources
+        - Agent Skills
+    validations:
+      required: true
+  - type: textarea
+    id: relevance
+    attributes:
+      label: Why is it useful for DevRel practitioners?
+      description: Summarize the resource's practical value rather than its marketing claims.
+    validations:
+      required: true
+  - type: checkboxes
+    id: checks
+    attributes:
+      label: Submission checks
+      options:
+        - label: I opened the URL and confirmed that it currently works.
+          required: true
+        - label: I searched the README for both this title and URL and did not find an existing entry.
+          required: true
+        - label: This is the original publisher or author URL, not an aggregator, mirror, or tracked link.
+          required: true
