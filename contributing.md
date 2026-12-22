@@ -32,8 +32,10 @@ Also follow the [Awesome list pull request guidelines](https://github.com/sindre
 
 After reviewing and adding an Agent Skill, run
 `node scripts/refresh-skills.mjs --normalize-existing` to normalize its entry
-and update counts without contacting SkillsMP. The API refresh requires
-`SKILLSMP_API_KEY` and keeps unreviewed results in the candidate report.
+and update counts without contacting SkillsMP. This command changes only
+`README.md`. It leaves any pending review queue in
+`scripts/skills-refresh-report.json` untouched. Only a successful API refresh
+with `SKILLSMP_API_KEY` writes the discovery report.
 
 Run `pnpm precommit` to validate the working tree and check staged whitespace.
 GitHub runs the same catalog tests and awesome-lint on every PR, plus actionlint.
