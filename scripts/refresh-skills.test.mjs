@@ -1,4 +1,16 @@
 import assert from "node:assert/strict";
+import { execFileSync } from "node:child_process";
+import {
+  copyFileSync,
+  mkdirSync,
+  mkdtempSync,
+  readFileSync,
+  realpathSync,
+  rmSync,
+  writeFileSync,
+} from "node:fs";
+import { tmpdir } from "node:os";
+import { join } from "node:path";
 import test from "node:test";
 
 import {
@@ -72,8 +84,7 @@ test("a malformed result page cannot be hidden by a successful category query", 
   assert.deepEqual(await fetchCategorySkills(config, options), [good]);
 });
 
-test("every listed skill survives a scheduled refresh and links to its author", async () => {
-  const { readFileSync } = await import("node:fs");
+test("every listed skill survives a scheduled refresh and links to its author", () => {
   const md = readFileSync(new URL("../README.md", import.meta.url), "utf8");
   const existing = parseExistingSkills(md);
   const { categoryData } = mergeCategoryData(existing, emptyCategoryMap());
@@ -370,6 +381,58 @@ test("refresh parsing and rewriting preserve CRLF content and counts", () => {
     updateResourceCounts(updated),
     /curated list of \*\*2\*\* resources/,
   );
+});
+
+test("offline normalization fixes the README without rewriting the discovery queue", (t) => {
+  // macOS may expose the temporary directory through the /var symlink.
+  const cwd = mkdtempSync(join(realpathSync(tmpdir()), "skills-refresh-"));
+  t.after(() => rmSync(cwd, { recursive: true, force: true }));
+  const scripts = join(cwd, "scripts");
+  mkdirSync(scripts);
+  for (const file of ["refresh-skills.mjs", "validate-readme.mjs"]) {
+    copyFileSync(new URL(file, import.meta.url), join(scripts, file));
+  }
+  const readme = join(cwd, "README.md");
+  const report = join(scripts, "skills-refresh-report.json");
+  const original = readFileSync(new URL("../README.md", import.meta.url), "utf8");
+  writeFileSync(readme, original);
+  writeFileSync(
+    join(cwd, "mock.mjs"),
+    `globalThis.setTimeout = queueMicrotask;
+     globalThis.fetch = async () => Response.json([{
+       name: "fixture-guide", author: "fixture",
+       skillUrl: "https://skillsmp.com/fixture-guide",
+       githubUrl: "https://github.com/fixture/repo/tree/main/fixture-guide"
+     }]);`,
+  );
+  const cli = join(scripts, "refresh-skills.mjs");
+  const apiLog = execFileSync(process.execPath, ["--import", "./mock.mjs", cli], {
+    cwd,
+    env: { SKILLSMP_API_KEY: "fixture" },
+    encoding: "utf8",
+  });
+  const before = readFileSync(report);
+  const discovery = JSON.parse(before.toString());
+  assert.equal(discovery.mode, "api-refresh");
+  assert.deepEqual(
+    discovery.reviewCandidates.map((row) => row.name),
+    ["fixture-guide"],
+  );
+  assert.match(apiLog, /Report saved/);
+
+  writeFileSync(
+    readme,
+    original.replace(/\*\*\d+\*\* resources/, "**0** resources"),
+  );
+  const log = execFileSync(process.execPath, [cli, "--normalize-existing"], {
+    cwd,
+    env: {},
+    encoding: "utf8",
+  });
+  assert.equal(readFileSync(readme, "utf8"), original);
+  assert.deepEqual(readFileSync(report), before);
+  assert.match(log, /Discovery report left untouched/);
+  assert.doesNotMatch(log, /Report saved|Removed/);
 });
 
 test("refresh reports are deterministic when semantic results do not change", () => {

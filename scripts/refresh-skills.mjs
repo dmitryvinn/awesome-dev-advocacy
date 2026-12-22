@@ -789,8 +789,16 @@ async function main() {
     fs.writeFileSync(README_PATH, readme);
     console.log("README.md updated");
   }
+
+  if (normalizeExistingOnly) {
+    console.log(
+      `Retained all ${totalSkills} approved skills. Discovery report left untouched.`,
+    );
+    return;
+  }
+
   const report = createRefreshReport({
-    mode: normalizeExistingOnly ? "normalize-existing" : "api-refresh",
+    mode: "api-refresh",
     totalSkills,
     skillsRemovedDuringNormalization: existingSkillCount - totalSkills,
     filteredExistingSkills,
@@ -798,15 +806,6 @@ async function main() {
     categoriesProcessed: Object.keys(CATEGORIES).length,
   });
   fs.writeFileSync(REPORT_PATH, JSON.stringify(report, null, 2) + "\n");
-
-  if (normalizeExistingOnly) {
-    console.log(
-      `\nDone! Removed ${existingSkillCount - totalSkills} duplicate or unreviewed skills; ` +
-        `${totalSkills} remain`,
-    );
-    console.log(`Report saved to ${REPORT_PATH}`);
-    return;
-  }
 
   console.log(
     `\nDone! Total approved skills: ${totalSkills}, ` +
