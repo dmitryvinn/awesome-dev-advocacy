@@ -16,6 +16,8 @@ Awesome Developer Advocacy is a curated list of **3360** resources for people wh
 
 Start with the guides for writing documentation, giving a talk or building a community. The collection also covers technical program management and forward deployed engineering, from coordinating a launch to testing an integration with customers. Dated reports and recordings are historical references.
 
+The project dedicates its own catalog text, organization and maintenance scripts to the public domain under [CC0 1.0](LICENSE). Linked works, third-party skills and logo artwork retain their own terms.
+
 ## Contents
 
 - [Books](#books)

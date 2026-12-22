@@ -2,6 +2,8 @@
 
 Thanks for helping keep Awesome Developer Advocacy useful and trustworthy. By participating, you agree to follow the [Contributor Code of Conduct](code-of-conduct.md).
 
+By contributing original catalog text or maintenance code, you agree to release your contribution under [CC0 1.0](LICENSE). Write descriptions in your own words and link to the original work. Its author retains the rights to that work.
+
 ## What belongs here
 
 Submit resources that directly help people practice or lead developer relations, developer advocacy, developer experience, technical content, speaking, or developer-community programs.
