@@ -180,6 +180,50 @@ test("fetchSkills retries rate limits and honors Retry-After", async () => {
   assert.deepEqual(result, [{ name: "community-helper" }]);
 });
 
+test("the discovery plan covers all categories within a single public allowance", () => {
+  const categories = Object.values(CATEGORIES);
+  const queries = categories.flatMap((config) => config.queries);
+  assert.equal(categories.length, 8);
+  assert.ok(categories.every((config) => config.queries.length));
+  assert.equal(queries.length, 12);
+  assert.equal(new Set(queries).size, queries.length);
+});
+
+test("long minute windows are respected and uncertain or exhausted searches stop", async () => {
+  const delays = [];
+  let attempts = 0;
+  await fetchSkills("docs", 1, {
+    fetchImpl: async () =>
+      ++attempts === 1
+        ? Response.json(
+            { error: { code: "RATE_LIMITED" } },
+            { status: 429, headers: { "Retry-After": "58" } },
+          )
+        : Response.json([]),
+    sleepImpl: async (ms) => delays.push(ms),
+  });
+  assert.deepEqual(delays, [58000]);
+  for (const [code, status] of [
+    ["SEARCH_COMPLETION_UNCERTAIN", 503],
+    ["DAILY_QUOTA_EXCEEDED", 429],
+    ["MONTHLY_QUOTA_EXCEEDED", 429],
+  ]) {
+    let calls = 0;
+    await assert.rejects(
+      fetchSkills("docs", 1, {
+        fetchImpl: async () => {
+          calls++;
+          return Response.json({ error: { code } }, { status });
+        },
+        sleepImpl: async () => assert.fail("must stop"),
+      }),
+      /uncertain completion|allowance to reset/,
+    );
+    assert.equal(calls, 1);
+  }
+  await assert.rejects(fetchSkills("docs", 51), /result limit/);
+});
+
 test("fetchSkills does not retry non-transient API errors", async () => {
   let attempts = 0;
   await assert.rejects(
@@ -394,7 +438,10 @@ test("offline normalization fixes the README without rewriting the discovery que
   }
   const readme = join(cwd, "README.md");
   const report = join(scripts, "skills-refresh-report.json");
-  const original = readFileSync(new URL("../README.md", import.meta.url), "utf8");
+  const original = readFileSync(
+    new URL("../README.md", import.meta.url),
+    "utf8",
+  );
   writeFileSync(readme, original);
   writeFileSync(
     join(cwd, "mock.mjs"),
@@ -406,12 +453,44 @@ test("offline normalization fixes the README without rewriting the discovery que
      }]);`,
   );
   const cli = join(scripts, "refresh-skills.mjs");
-  const apiLog = execFileSync(process.execPath, ["--import", "./mock.mjs", cli], {
-    cwd,
-    env: { SKILLSMP_API_KEY: "fixture" },
-    encoding: "utf8",
-  });
+  const apiLog = execFileSync(
+    process.execPath,
+    ["--import", "./mock.mjs", cli],
+    {
+      cwd,
+      env: { SKILLSMP_API_KEY: "fixture" },
+      encoding: "utf8",
+    },
+  );
   const before = readFileSync(report);
+  writeFileSync(
+    join(cwd, "public.mjs"),
+    `
+    import "./mock.mjs";
+    const mock = globalThis.fetch;
+    let calls = 0;
+    globalThis.fetch = async (url, options) => {
+      if (new Headers(options.headers).has("Authorization")) throw Error("unexpected key");
+      calls++;
+      return mock();
+    };
+    globalThis.setTimeout = (fn, ms) => {
+      if (ms < 7000) throw Error("request spacing");
+      queueMicrotask(fn);
+    };
+    process.on("exit", () => { if (calls !== 12) process.exitCode = 2; });
+  `,
+  );
+  execFileSync(
+    process.execPath,
+    ["--import", "./public.mjs", cli, "--public-search"],
+    {
+      cwd,
+      env: { SKILLSMP_API_KEY: "unused-fixture" },
+      encoding: "utf8",
+    },
+  );
+  assert.deepEqual(readFileSync(report), before);
   const discovery = JSON.parse(before.toString());
   assert.equal(discovery.mode, "api-refresh");
   assert.deepEqual(
