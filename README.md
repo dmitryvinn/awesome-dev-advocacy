@@ -2724,7 +2724,7 @@ Channels and recording archives covering developer advocacy and technical educat
 - [Tokscale](https://github.com/junhoyeo/tokscale) - Compare token usage and estimated costs across AI coding agents with a command-line tool and dashboard.
 - [Tonic.ai](https://www.tonic.ai/)
 - [Top developer experience AI tools](https://eliteai.tools/tag/developer-experience)
-- [Topcoder](https://www.topcoder.com/opportunities/challenge) - Browse development challenges and compare the deliverables and judging criteria.
+- [Topcoder](https://www.topcoder.com/ai-hub/ai-exponential-league) - See how Topcoder’s AI Exponential League explains its developer challenges, points and season standings.
 - [TopoJSON](https://github.com/mbostock/topojson)
 - [Transformers GitHub Repository](https://github.com/huggingface/transformers)
 - [transistor.fm](https://transistor.fm/)
