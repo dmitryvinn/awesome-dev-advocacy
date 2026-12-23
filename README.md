@@ -12,7 +12,7 @@
 	<a href="https://twitter.com/DmitryVinnik">Twitter</a>&nbsp;&nbsp;&nbsp;
 </p>
 
-Awesome Developer Advocacy is a curated list of **3360** resources for people who help developers learn, build and contribute. It follows the [Awesome](https://github.com/sindresorhus/awesome) format created by Sindre Sorhus.
+Awesome Developer Advocacy is a curated list of **3358** resources for people who help developers learn, build and contribute. It follows the [Awesome](https://github.com/sindresorhus/awesome) format created by Sindre Sorhus.
 
 Start with the guides for writing documentation, giving a talk or building a community. The collection also covers technical program management and forward deployed engineering, from coordinating a launch to testing an integration with customers. Dated reports and recordings are historical references.
 
@@ -163,10 +163,10 @@ The project dedicates its own catalog text, organization and maintenance scripts
 	- Author: Mark Baker
 	- Focus Area: Technical Writing and Documentation
 	- [Link](https://xmlpress.net/publications/eppo/)
-- "Frictionless: How to Outpace Your Competition in the AI Era"
+- "Frictionless: 7 Steps to Remove Barriers, Unlock Value, and Outpace Your Competition in the AI Era"
 	- Author: Nicole Forsgren
 	- Focus Area: Developer Experience
-	- [Link](https://developerexperiencebook.com/)
+	- [Link](https://nicolefv.com/writing)
 - "Fundamentals of Data Engineering"
 	- Author: Joe Reis & Matt Housley
 	- Focus Area: Data Engineering
@@ -174,7 +174,7 @@ The project dedicates its own catalog text, organization and maintenance scripts
 - "Getting Started in Developer Relations"
 	- Author: Sam Julien
 	- Focus Area: Developer Advocacy
-	- [Link](https://learn.samjulien.com/getting-started-in-developer-relations)
+	- [Link](https://www.samjulien.com/getting-started-in-developer-relations/)
 - "How to Know a Person"
 	- Author: David Brooks
 	- Focus Area: Writing and Communication
@@ -461,7 +461,7 @@ Explore recurring events and recordings from past editions. Year-specific links 
 - [DeveloperWeek](https://www.developerweek.com/) - A conference and exhibition for developers in Santa Clara, California.
 - [DevOpsDays Tokyo 2024](https://devopsdays.org/events/2024-tokyo/welcome/) - An archived Tokyo program on software delivery and operations. The page also links to the newer event.
 - [Devoxx](https://devoxx.com/)
-- [DevRelCon](https://devrelcon.dev)
+- [DevRelCon](https://developerrelations.com/devrelcon/)
 - [DevRelCon LATAM 2023](https://developerrelations.com/devrelcon/devrelcon-latam-2023/) - Recordings from the online developer relations conference held in February 2023.
 - [DevRelCon New York 2026](https://developerrelations.com/devrelcon/devrelcon-new-york-2026/) - Recordings from the July 2026 conference on developer tools and developer experience.
 - [DevRelCon San Francisco 2019](https://developerrelations.com/devrelcon/devrelcon-san-francisco-2019/) - Recordings from the 2019 conference on developer experience, building teams and community programs.
@@ -561,7 +561,6 @@ Blogs, publication archives and changelogs from DevRel practitioners and develop
 - [15 Best Podcasts for Developers](https://x-team.com/magazine/best-podcasts-for-developers)
 - [15 DevEx Metrics to Consider: (Because 14 Wasn’t Enough)](https://jellyfish.co/library/developer-experience/metrics/)
 - [15 Essential UX Design Principles and Practices for Developers](https://www.uxmatters.com/mt/archives/2024/04/15-essential-ux-design-principles-and-practices-for-developers.php)
-- [16 Most Useful Infrastructure as Code (IaC) Tools for 2026](https://spacelift.io/blog/infrastructure-as-code-tools)
 - [20 Speaker Portfolio Examples to Command Attention](https://authory.com/examples/speaker-portfolio-examples)
 - [2025 Developer Tool Trends: What Marketers Need to Know](https://business.daily.dev/resources/2025-developer-tool-trends-what-marketers-need-to-know/)
 - [2025 in Review: Developer Experience](https://roboticseabass.com/2025/12/27/2025-in-review-developer-experience/)
@@ -569,7 +568,7 @@ Blogs, publication archives and changelogs from DevRel practitioners and develop
 - [24 Best Virtual Event Platforms Reviewed in 2026](https://peoplemanagingpeople.com/tools/best-virtual-event-platform/)
 - [3 secret strategies every developer marketer needs to know](https://www.productmarketingalliance.com/developer-marketing/the-developer-marketing-arsenal-3-secret-strategies-every-developer-marketer-needs-to-know/)
 - [3 ways engineering leaders can reduce cognitive load and process friction](https://www.hashicorp.com/en/blog/3-ways-engineering-leaders-can-reduce-cognitive-load-and-process-friction)
-- [30+ Public Speaking Tips for Developers](https://www.outsystems.com/blog/posts/public-speaking-tips-for-developers/)
+- [30+ Public Speaking Tips for Developers](https://web.archive.org/web/20230924080839/https://www.outsystems.com/blog/posts/public-speaking-tips-for-developers/) - Archived article on preparing for a first talk, rehearsing a demo and answering questions.
 - [35 questions to ask in your developer experience surveys](https://www.swarmia.com/blog/developer-survey-questions/)
 - [4 Best Practices for Integrating AI & Machine Learning in APIs](https://www.gravitee.io/blog/4-best-practices-for-integrating-ai-machine-learning-in-ap-is)
 - [4 Keys 2 Fun: Nicole Lazzaro's Game Design Framework (Part 1 of 4)](https://yukaichou.com/behavioral-design/4-keys-2-fun-part-1-4/)
@@ -607,7 +606,7 @@ Blogs, publication archives and changelogs from DevRel practitioners and develop
 - [A Developer's Guide: Giving Your First Conference Talk](https://www.linkedin.com/pulse/developers-guide-giving-your-first-conference-talk-herrmannsd%C3%B6rfer-vd8qf)
 - [A Framework for Developer Relations](https://dev.to/carolinelewko/a-framework-for-developer-relations-2kj2)
 - [A fresher’s guide to DevRel](https://medium.com/hackernoon/a-freshers-guide-to-devrel-10f0d814111e)
-- [A Guide to Public Speaking For Software Engineers](https://www.wearedevelopers.com/en/magazine/324/public-speaking-for-software-engineers)
+- [A Guide to Public Speaking For Software Engineers](https://www.wearedevelopers.com/magazine/324-a-guide-to-public-speaking-for-software-engineers)
 - [A Quantitative Comparison of Serving Platforms for Neural Networks](https://biano-ai.github.io/research/2021/08/16/quantitative-comparison-of-serving-platforms-for-neural-networks.html)
 - [A survivor's guide to Artificial Intelligence courses at Stanford](https://huyenchip.com/2018/03/30/guide-to-Artificial-Intelligence-Stanford.html)
 - [AARRR Metrics](https://www.slideshare.net/dmc500hats/startup-metrics-for-pirates-long-version)
@@ -629,7 +628,6 @@ Blogs, publication archives and changelogs from DevRel practitioners and develop
 - [AI in Technical Writing - Examples and Reusable Prompts](https://writeme.ai/blog/ai-in-technical-writing-examples-and-reusable-prompts/)
 - [AI model deployment: Best practices for production environments](https://launchdarkly.com/blog/ai-model-deployment/)
 - [AI Prompting for Technical Writers: From Curiosity to a Core Skill](https://www.linkedin.com/pulse/ai-prompting-technical-writers-from-curiosity-core-skill-mohideen-p-ve9oc)
-- [AI startup dev relations](https://scouts.yutori.com/ad695fc9-723f-468a-b14f-6da1f4a55da4)
 - [AI tools for developers: 12 essential solutions for 2026](https://monday.com/blog/rnd/ai-tools-for-developers/)
 - [AI-Generated Code: A Double-Edged Sword for Developers](https://www.veracode.com/blog/ai-generated-code-security-risks/)
 - [AI-Powered APIs: REST vs GraphQL vs gRPC Performance](https://smartdev.com/ai-powered-apis-grpc-vs-rest-vs-graphql/)
@@ -665,17 +663,18 @@ Blogs, publication archives and changelogs from DevRel practitioners and develop
 - [Balancing Metrics and Perceptions: Assessing Developer Experience](https://alediaferia.com/2024/05/30/balancing-metrics-and-perceptions-assessing-developer-experience-in-software-delivery/)
 - [Basic Tutorial RAG with Llama-Index](https://medium.com/@kofsitho/basic-tutorial-rag-with-llama-index-8927a5716dd1)
 - [Basic video production for developers](https://www.contentful.com/blog/filmmaking-for-developers-basics-of-video-production/)
+- [Best 11 AI Agent Frameworks](https://www.lindy.ai/blog/ai-agent-frameworks) - Lindy compares eleven agent frameworks and discusses setup, intended use cases and limitations.
 - [Best AI Coding Agents for 2026: Real-World Developer Reviews](https://www.faros.ai/blog/best-ai-coding-agents-2026)
 - [Best AI Coding Agents Summer 2025](https://martinterhaak.medium.com/best-ai-coding-agents-summer-2025-c4d20cd0c846)
 - [Best AI Observability Tools for Autonomous Agents in 2026](https://arize.com/blog/best-ai-observability-tools-for-autonomous-agents-in-2026/)
-- [Best Community Engagement Strategies](https://www.advocu.com/post/best-community-engagement-strategies)
+- [Best Community Engagement Strategies](https://advocu.com/post/best-community-engagement-strategies)
 - [Best Developer Portals](https://pronovix.com/articles/best-developer-portals)
 - [Best live streaming SDK and API providers for developers](https://www.mux.com/articles/best-live-streaming-sdk-and-api-providers-for-developers)
 - [Best Pitches/Demos of All Time](https://dx.tips/pitches)
 - [Best practices for API design in 2024](https://rkoots.github.io/blog/ai/technology/engineering/2026/03/25/best-practices-for-api-design-in-2024-latest-updates-1774408469/)
 - [Best Practices for Deploying Machine Learning Models in Production](https://medium.com/@nemagan/best-practices-for-deploying-machine-learning-models-in-production-10b690503e6d)
 - [Best practices for Developer Relations Programs to measure success of an API platform](https://www.moesif.com/blog/developer-relations/measure-success/Best-practices-for-Developer-Relations-Programs-to-measure-success-of-an-API-platform/)
-- [Best Practices for Managing and Leading a Team of Developer Advocates](https://www.advocu.com/post/best-practices-for-managing-and-leading-a-team-of-developer-advocates)
+- [Best Practices for Managing and Leading a Team of Developer Advocates](https://advocu.com/post/best-practices-for-managing-and-leading-a-team-of-developer-advocates)
 - [Best Practices in API Design](https://swagger.io/resources/articles/best-practices-in-api-design/)
 - [Best Practices When Developing eLearning Podcasts](https://elearningindustry.com/best-practices-when-developing-elearning-podcasts)
 - [Best TTS APIs in 2026: ElevenLabs, Google, AWS & 9 More Compared](https://www.speechmatics.com/company/articles-and-news/best-tts-apis-in-2025-top-12-text-to-speech-services-for-developers)
@@ -884,7 +883,6 @@ Blogs, publication archives and changelogs from DevRel practitioners and develop
 - [Getting Started with Sentiment Analysis using Python](https://huggingface.co/blog/sentiment-analysis-python)
 - [Getting Started with Streaming on Twitch](https://dev.to/nickytonline/getting-started-with-streaming-on-twitch-4im7)
 - [Getting Through Awkwardness in Networking](https://leaddev.com/personal-development/getting-through-awkwardness-networking)
-- [GitBook vs ReadMe: Which Developer Docs Tool Wins in 2026?](https://happysupport.ai/blog/gitbook-vs-readme)
 - [GitHub Copilot vs. Cursor vs. Tabnine: How to choose the right AI coding assistant](https://getdx.com/blog/compare-copilot-cursor-tabnine/)
 - [GitHub’s top blogs of 2024](https://github.blog/developer-skills/githubs-top-blog-posts-of-2024/)
 - [Globalising a champions program](https://developerrelations.com/case-studies/globalising-a-champions-program/) - How Elastic recognized contributors across languages and regions.
@@ -991,7 +989,7 @@ Blogs, publication archives and changelogs from DevRel practitioners and develop
 - [How to write excellent technical documentation](https://getdx.com/blog/tech-documentation/)
 - [How to Write Technical Tutorials That Developers Actually Use](https://draft.dev/learn/great-technical-tutorials-address-the-why-and-how)
 - [How Users Read on the Web](https://www.nngroup.com/articles/how-users-read-on-the-web/)
-- [How we built our multi-agent research system](https://www.anthropic.com/engineering/multi-agent-research-system)
+- [How we built our multi-agent research system](https://www.anthropic.com/research/multi-agent-research-system)
 - [How we maintain a healthy open source project](https://medium.com/spiffworkflow/how-we-maintain-a-healthy-open-source-project-2e6d7115f668)
 - [How We Measure Developer Experience at Trybe](https://dev.to/eminetto/how-we-measure-developer-experience-at-trybe-2po1)
 - [How we rolled out one of the largest Python 3 migrations ever](https://dropbox.tech/application/how-we-rolled-out-one-of-the-largest-python-3-migrations-ever) - Dropbox engineers explain how they moved a large desktop application to a new runtime.
@@ -1191,7 +1189,7 @@ Blogs, publication archives and changelogs from DevRel practitioners and develop
 - [The Art and Science of Developer Marketing: How Content ...](https://www.linkedin.com/pulse/art-science-developer-marketing-how-content-strategy-jen-wike-huger-dq9ae)
 - [The Beginner’s Guide to Text Embeddings & Techniques](https://www.deepset.ai/blog/the-beginners-guide-to-text-embeddings)
 - [The best AI artificial intelligence tools for developers](https://www.port.io/blog/best-ai-tools-developers)
-- [The Best AI Coding Assistants: A Full Comparison of 17 Tools](https://axify.io/blog/the-best-ai-coding-assistants-a-full-comparison-of-17-tools)
+- [The Best AI Coding Assistants: 20 Tools Reviewed for 2026](https://axify.io/blog/the-best-ai-coding-assistants-a-full-comparison-of-20-tools) - Axify compares 20 coding assistants, their pricing and their fit for different development workflows.
 - [The Best Open-Source LLMs in 2026](https://web.archive.org/web/20261105132256/https://www.bentoml.com/blog/navigating-the-world-of-open-source-large-language-models) - An archived June 2026 comparison of models, inference optimization and self-hosting from BentoML.
 - [The best research papers on developer productivity](https://getdx.com/blog/best-research-papers-developer-productivity/)
 - [The blog outline that beats all other blog outlines (for me).](https://www.erinmikailstaples.com/the-blog-outline-that-beats-all-other-blog-outlines/)
@@ -1259,7 +1257,6 @@ Blogs, publication archives and changelogs from DevRel practitioners and develop
 - [Top 10 Developer Advocacy Platforms Compared 2024](https://daily.dev/blog/top-10-developer-advocacy-platforms-compared-2024/)
 - [Top 10 NLP Tools in 2026: The Ultimate Developer's Guide](https://kairntech.com/blog/articles/top-10-nlp-tools-in-2026-a-complete-guide-for-developers-and-innovators/)
 - [Top 100 Software Testing Blogs and Websites To Follow](https://bloggers.feedspot.com/software_testing_blogs/)
-- [Top 11 AI Agent Frameworks (2026): Expert-Tested & ...](https://www.lindy.ai/blog/best-ai-agent-frameworks)
 - [Top 12 Open Source AI Platforms to Add to Your Tech Stack](https://www.digitalocean.com/resources/articles/open-source-ai-platforms)
 - [Top 5 Development Security Best Practices for Safer Software](https://www.revenera.com/blog/software-composition-analysis/development-security-best-practices-our-top-5-suggestions/)
 - [Top 5 Open-Source LLM Evaluation Frameworks in 2026](https://dev.to/guybuildingai/-top-5-open-source-llm-evaluation-frameworks-in-2024-98m)
@@ -1326,7 +1323,6 @@ Blogs, publication archives and changelogs from DevRel practitioners and develop
 - [What is the future of Documentation in a world of AI](https://medium.com/@gideonbehrensmeyer/what-is-the-future-of-documentation-in-a-world-of-ai-81c52921f2df)
 - [What is the SPACE framework and when should you use it?](https://getdx.com/blog/space-metrics/)
 - [What is TTFHW?](https://www.moesif.com/blog/technical/api-product-management/What-is-TTFHW/)
-- [What Lambda Vercel Edge Functions actually does and when to use it](https://hoop.dev/blog/what-lambda-vercel-edge-functions-actually-does-and-when-to-use-it)
 - [What makes a great tech talk?](https://about.gitlab.com/blog/what-makes-a-great-tech-talk/)
 - [What makes a team effective at Google](https://business.google.com/us/think/future-of-marketing/five-dynamics-effective-team/)
 - [What Makes API Documentation AI-Ready: Code Examples](https://docsbydesign.com/2026/02/17/what-makes-api-documentation-ai-ready-code-examples/)
@@ -1550,7 +1546,7 @@ Channels and recording archives covering developer advocacy and technical educat
 - [How to Market Yourself as a Dev with swyx](https://www.youtube.com/watch?v=bcca0VCJe9Q)
 - [How to measure developer love and reach with the Orbit Model](https://developerrelations.com/talks/how-to-measure-developer-love-and-reach/)
 - [How To Organize A Hackathon Event On NOTION (Complete 2025 Guide)](https://www.youtube.com/watch?v=9UKISV_qieo)
-- [How to Run a Successful User Story Writing Workshop](https://www.mountaingoatsoftware.com/blog/video-training-how-to-run-a-successful-user-story-writing-workshop)
+- [How to Run a Successful User Story Writing Workshop](https://web.archive.org/web/20241112193146/https://www.mountaingoatsoftware.com/blog/video-training-how-to-run-a-successful-user-story-writing-workshop) - Archived video lesson on facilitating a workshop to write user stories with a team.
 - [How to run an AI Prompt Writing Hackathon - DIY Facilitator Guide](https://www.youtube.com/watch?v=QOnABf_lpyY)
 - [How to scale a developer relations team](https://developerrelations.com/talks/how-to-scale-a-developer-relations-team/)
 - [How to scale developer relations through content](https://developerrelations.com/talks/scale-developer-relations-content/)
@@ -1633,7 +1629,6 @@ Channels and recording archives covering developer advocacy and technical educat
 - [Starting up Startup DevRel](https://lornajane.net/resource/starting-up-startup-devrel)
 - [State of Developer Relations 2024: What You NEED to Know!](https://www.youtube.com/watch?v=kcv_uQbd4OY)
 - [Staying ethical in a generative AI world](https://developerrelations.com/talks/staying-ethical-in-a-generative-ai-world/)
-- [Storytelling for Technical People: Communicating Technical Ideas More Clearly](https://www.youtube.com/watch?v=1IrsxzE6WRw)
 - [Strategies for Enterprise Growth through Developer Ecosystems](https://www.youtube.com/watch?v=BLH56kNJPtA)
 - [Strategy for developer outreach](https://developerrelations.com/talks/strategy-for-developer-outreach/)
 - [Structured Output with Outlines](https://www.youtube.com/watch?v=6YxF8P3HFa8)
@@ -1822,7 +1817,6 @@ Channels and recording archives covering developer advocacy and technical educat
 - [The Pragmatic Engineer](https://newsletter.pragmaticengineer.com/) - Gergely Orosz reports on engineering practices, teams and careers. Some articles require a subscription.
 - [The React Native Newsletter](https://reactnativenewsletter.com/)
 - [The Real Python Newsletter](https://realpython.com/newsletter/)
-- [The Web Designer](https://the-webdesigner.co/)
 - [This Week In React](https://thisweekinreact.com/) - A digest of React and React Native updates for teams maintaining tutorials and sample applications.
 - [TLDR Tech](https://tldr.tech)
 - [TypeScript Weekly](https://typescript-weekly.com/)
@@ -1988,7 +1982,6 @@ Channels and recording archives covering developer advocacy and technical educat
 - [Amazon Developer Advocate Salary](https://www.levels.fyi/companies/amazon/salaries/software-engineer/title/developer-advocate) - Company-specific compensation estimates from Levels.fyi. The sample may be restricted or too small for a useful comparison.
 - [An actionable framework for understanding and improving developer experience](https://michaelagreiler.com/posts/two-years-in-review-2021/media/Framework-for-Understanding-and-Improving.pdf)
 - [Announcing the State of Platform Engineering Report Vol 4](https://platformengineering.org/blog/announcing-the-state-of-platform-engineering-vol-4)
-- [API Economy 2024 State of the Market Report](https://boomi.com/content/report/api-economy-2024/)
 - [Building Scalable API Ecosystems in the Cloud: Leveraging AI for Developer Experience](https://www.researchgate.net/publication/390272117_Building_Scalable_API_Ecosystems_in_the_Cloud_Leveraging_AI_for_Developer_Experience_Personalization_and_Automated_API_Management)
 - [Developer Experience - DZone Trend Report](https://dzone.com/trendreports/developer-experience-1)
 - [Developer Experience Is New Territory For Most](https://www.forrester.com/report/developer-experience-is-new-territory-for-most/RES180910)
@@ -2133,7 +2126,7 @@ Channels and recording archives covering developer advocacy and technical educat
 - [DevRel Community](https://in.linkedin.com/company/devrel-community)
 - [DevRel Community Africa](https://devrelcomafrica.xyz/)
 - [DevRel Foundation Community](https://lists.dev-rel.org/g/community)
-- [DevRel Foundation community channels](https://dev-rel.org/join-us)
+- [DevRel Foundation community channels](https://dev-rel.org/join)
 - [DevRel Foundation Community Touchpoints](https://dev-rel.org/community/touchpoints) - Join public calls or propose a short demonstration of a developer relations workflow.
 - [DevRel Foundation working groups](https://dev-rel.org/about/working-groups) - Join public working groups on developer relations practices and contribute to open projects.
 - [DevRel India community archive](https://web.archive.org/web/20250807005604/https://devrelindia.in/) - This August 2025 snapshot describes the community’s mission and local focus. Its GitHub pages are no longer public.
@@ -2156,14 +2149,14 @@ Channels and recording archives covering developer advocacy and technical educat
 - [First Run UX](https://first-run-ux.kryshiggins.com/)
 - [First Timers Only](https://www.firsttimersonly.com/)
 - [Flet Discord](https://discord.com/invite/flet)
-- [Flowise GitHub](https://github.com/FlowiseAI/Flowise)
+- [Flowise GitHub](https://github.com/FlowiseAI/Flowise) - Archived source for the low-code Flowise editor. Useful for studying how visual workflows were implemented.
 - [FOSS Sustainability](https://fosssustainability.com/)
 - [freeCodeCamp](https://www.freecodecamp.org/)
 - [freeCodeCamp Discord](https://discord.com/invite/freecodecamp)
 - [Frontend Developers Discord](https://discord.com/invite/frontend)
 - [Game Developers Conference (GDC)](https://gdconf.com/)
 - [GDG Kuala Lumpur](https://gdg.community.dev/gdg-kuala-lumpur/)
-- [GitHub Discussions](https://github.com/features/discussions)
+- [GitHub Discussions](https://github.com/orgs/community/discussions) - Browse GitHub’s own community forum to see how product questions, feature requests and accepted answers are organized.
 - [GitHub Stars](https://stars.github.com/)
 - [Global AI Community](https://globalai.community/)
 - [Good coding Twitch streamers to follow to become a better coder?](https://www.reddit.com/r/learnprogramming/comments/18ast2x/good_coding_twitch_streamers_to_follow_to_become/)
@@ -2209,8 +2202,8 @@ Channels and recording archives covering developer advocacy and technical educat
 - [Magento Community](https://business.adobe.com/products/commerce/community.html)
 - [Mastodon Trunk](https://communitywiki.org/trunk)
 - [Mexico Tech Week](https://www.mexicotechweek.mx/)
-- [Microsoft Cloud Advocates](https://developer.microsoft.com/en-us/advocates/)
 - [Microsoft Most Valuable Professional](https://mvp.microsoft.com/mvp)
+- [Microsoft Reactor](https://developer.microsoft.com/en-us/reactor/) - Find developer workshops, livestreams and local events run by Microsoft.
 - [Most Impactful RAG Papers](https://github.com/aishwaryanr/awesome-generative-ai-guide/blob/main/research_updates/rag_research_table.md)
 - [Move from SE to Developer Relations?](https://www.reddit.com/r/salesengineers/comments/13y5rxi/move_from_se_to_developer_relations/)
 - [Open Robotics Discourse](https://discourse.openrobotics.org/)
@@ -2550,7 +2543,7 @@ Channels and recording archives covering developer advocacy and technical educat
 - [javarevisited](https://medium.com/javarevisited)
 - [Jekyll](https://jekyllrb.com/)
 - [Jellyfish](https://jellyfish.co/)
-- [JetBrains AI](https://www.jetbrains.com/ai/)
+- [JetBrains AI](https://www.jetbrains.com/help/ai-assistant/about-ai-assistant.html)
 - [Jupyter](https://jupyter.org/)
 - [kahoot.com](https://kahoot.com/)
 - [Kap (for Mac)](https://getkap.co/)
@@ -2659,7 +2652,6 @@ Channels and recording archives covering developer advocacy and technical educat
 - [Recommendations AI](https://cloud.google.com/use-cases/recommendations)
 - [Render](https://render.com/)
 - [Replit](https://replit.com/)
-- [Replit Ghostwriter](https://replit.com/ghostwriter)
 - [reveal.js](https://revealjs.com/)
 - [ripgrep](https://github.com/BurntSushi/ripgrep)
 - [Riverside](https://riverside.com/)
@@ -2707,7 +2699,7 @@ Channels and recording archives covering developer advocacy and technical educat
 - [Swagger](https://swagger.io/)
 - [Swagger Codegen](https://swagger.io/tools/swagger-codegen/)
 - [Swagger Editor](https://editor.swagger.io/)
-- [Swagger UI](https://swagger.io/tools/swagger-ui/)
+- [Swagger UI](https://swagger.io/open-source/swagger-ui/)
 - [Swarmia](https://www.swarmia.com/)
 - [swlh](https://medium.com/swlh)
 - [Synthea](https://synthetichealth.github.io/synthea/)
@@ -2732,7 +2724,7 @@ Channels and recording archives covering developer advocacy and technical educat
 - [Tokscale](https://github.com/junhoyeo/tokscale) - Compare token usage and estimated costs across AI coding agents with a command-line tool and dashboard.
 - [Tonic.ai](https://www.tonic.ai/)
 - [Top developer experience AI tools](https://eliteai.tools/tag/developer-experience)
-- [Topcoder](https://www.topcoder.com/challenges)
+- [Topcoder](https://www.topcoder.com/opportunities/challenge) - Browse development challenges and compare the deliverables and judging criteria.
 - [TopoJSON](https://github.com/mbostock/topojson)
 - [Transformers GitHub Repository](https://github.com/huggingface/transformers)
 - [transistor.fm](https://transistor.fm/)
@@ -2938,6 +2930,7 @@ Channels and recording archives covering developer advocacy and technical educat
 - [Accessibility | Chrome for Developers](https://developer.chrome.com/docs/accessibility)
 - [Accessibility features reference | Chrome DevTools](https://developer.chrome.com/docs/devtools/accessibility/reference)
 - [Accessible Documents | Section508.gov](https://www.section508.gov/create/documents/)
+- [Add subtitles & captions](https://support.google.com/youtube/answer/2734796?hl=en) - YouTube explains how to upload timed captions, synchronize a transcript and edit subtitles for a technical video.
 - [Adding support resources to your project](https://docs.github.com/en/communities/setting-up-your-project-for-healthy-contributions/adding-support-resources-to-your-project) - Use a SUPPORT file to tell contributors where to ask questions and how to get help.
 - [Advancing AI safely and responsibly - Google](https://ai.google/safety/)
 - [Agent Observability: How to Monitor and Evaluate LLM Agents in Production](https://www.langchain.com/conceptual-guides/production-monitoring)
@@ -3076,6 +3069,7 @@ Channels and recording archives covering developer advocacy and technical educat
 - [Contextual research and observation](https://www.gov.uk/service-manual/user-research/contextual-research-and-observation) - GOV.UK explains how to observe real workflows and check assumptions about users’ needs.
 - [Contributor Covenant](https://www.contributor-covenant.org/)
 - [Contributor Growth](https://contribute.cncf.io/projects/best-practices/community/contributor-growth/)
+- [Core concepts, architecture and lifecycle](https://grpc.io/docs/what-is-grpc/core-concepts/) - The gRPC project explains service definitions, streaming calls, deadlines and what happens when a client cancels.
 - [Core ML Guide](https://github.com/mikeroyal/CoreML-Guide)
 - [CORE: A situational analysis framework for DevRel](https://developerrelations.com/guides/core-situational-analysis-framework-devrel/) - Assess your community, organization, relationships and ecosystem before choosing a DevRel strategy.
 - [CoreWeave Forge documentation for Weights & Biases users](https://docs.coreweave.com/forge-home)
@@ -3130,7 +3124,7 @@ Channels and recording archives covering developer advocacy and technical educat
 - [Developing for Web Accessibility](https://www.w3.org/WAI/tips/developing/)
 - [Developing web accessibility presentations and training](https://www.w3.org/WAI/teach-advocate/accessibility-training/) - Use W3C’s learning objectives, activities and presentation examples to plan a workshop.
 - [DevGuild: Developer-First Go-To-Market](https://www.heavybit.com/devguild/developer-first-go-to-market)
-- [DevRel and AI: A Department Lead's Self-Evaluation One Year In](https://www.ashryan.io/devrel-ai-as-department-lead/)
+- [DevRel and AI: A Department Lead's Self-Evaluation One Year In](https://www.ashryan.io/writing/devrel-ai-as-department-lead/)
 - [DevRel and the approval economy](https://developerrelations.com/guides/dev-rel-and-the-approval-economy/) - Matthew Revell explores how a developer audience comes to trust a company.
 - [DevRel Resources](https://github.com/odyslam/devrel-resources)
 - [DevRel Roadmap](https://roadmap.sh/devrel)
@@ -3157,7 +3151,7 @@ Channels and recording archives covering developer advocacy and technical educat
 - [Example error budget policy](https://sre.google/workbook/error-budget-policy/) - Google’s sample policy defines when a team should pause releases and focus on reliability.
 - [Example incident state document](https://sre.google/sre-book/incident-document/) - See how incident coordinators record responsibilities, status, actions and updates during an outage.
 - [Example SLO document](https://sre.google/workbook/slo-document/) - Google’s worked example connects a service objective to the specific measurements a team will use.
-- [Experimenting with AI in DevRel](https://www.ashryan.io/experimenting-with-ai-in-devrel/)
+- [Experimenting with AI in DevRel](https://www.ashryan.io/writing/experimenting-with-ai-in-devrel/)
 - [Facilitating technical writing courses](https://developers.google.com/tech-writing/for-instructors) - Google provides facilitator guides, pre-class work and exercises for in-person or virtual workshops.
 - [Feature Store for Machine Learning: Definition, Benefits](https://www.snowflake.com/en/fundamentals/feature-store/)
 - [Federated Learning Tutorial](https://sites.google.com/view/fl-tutorial/)
@@ -3168,8 +3162,8 @@ Channels and recording archives covering developer advocacy and technical educat
 - [Five changelog principles from best-in-class developer brands](https://www.mintlify.com/blog/five-changelog-principles-from-best-developer-brands)
 - [Five tips for harmony between dev rel and product teams](https://developerrelations.com/guides/five-tips-harmony-dev-rel-product-teams/) - Make developer feedback easier for product teams to evaluate and use.
 - [Flowise: A Guide With Demo Project](https://www.datacamp.com/tutorial/flowise)
-- [FlowiseAI documentation](https://docs.flowiseai.com/)
-- [FlowiseAI Tutorials](https://docs.flowiseai.com/tutorials)
+- [FlowiseAI documentation](https://github.com/FlowiseAI/FlowiseDocs/blob/main/en/SUMMARY.md) - Archived English guide to the Flowise visual editor and its components.
+- [FlowiseAI Tutorials](https://github.com/FlowiseAI/FlowiseDocs/tree/main/en/tutorials) - Archived examples of connecting tools, documents and language models in Flowise.
 - [Forward deployed engineering for enterprise AI](https://openai.com/business/forward-deployed-engineering/) - OpenAI describes how its engineers work with customers to put AI systems into production.
 - [FREE AI Tutorials, Automations, & Guides](https://www.sabrina.dev/p/start)
 - [From tactics to strategy: the DevRel measurement gap](https://chrisreddington.com/blog/devrel-tactics-to-strategy/)
@@ -3181,7 +3175,6 @@ Channels and recording archives covering developer advocacy and technical educat
 - [Generative AI for Enterprises](https://www.deloitte.com/us/en/what-we-do/capabilities/applied-artificial-intelligence/articles/generative-ai-for-enterprises.html)
 - [Generative Hut - Tutorials](https://www.generativehut.com/tutorials)
 - [Get Started with Edge AI Development](https://developer.arm.com/edge-ai/quickstart-guide)
-- [Get started with semantic search](https://www.elastic.co/docs/solutions/search/get-started/semantic-search)
 - [Getting Paid for Open Source Work](https://opensource.guide/getting-paid/)
 - [Getting started with Cirq](https://docs.ionq.com/sdks/cirq)
 - [Getting Started with Docusaurus](https://docusaurus.io/docs/category/getting-started)
@@ -3205,7 +3198,6 @@ Channels and recording archives covering developer advocacy and technical educat
 - [GraphQL Best Practices](https://graphql.org/learn/best-practices/)
 - [GraphQL query best practices](https://www.apollographql.com/docs/react/data/operation-best-practices)
 - [Growth Hacking with Apis | Startup Guide 2026 | Noizz.io](https://noizz.io/startup/growth-hacking-with-apis)
-- [gRPC API Reference | xAI Docs](https://docs.x.ai/developers/grpc-api-reference)
 - [Guidance on Applying WCAG 2.2 to Mobile Applications (WCAG2Mobile) — Draft Note](https://www.w3.org/TR/wcag2mobile-22/) - A W3C work-in-progress mapping WCAG 2.2 Level A and AA success criteria to native, mobile web, and hybrid applications; it is not an endorsed W3C Recommendation.
 - [Guide for Collaboration — The Turing Way](https://book.the-turing-way.org/collaboration/collaboration)
 - [Guide for project contributors](https://community.apache.org/newcomers/)
@@ -3254,7 +3246,7 @@ Channels and recording archives covering developer advocacy and technical educat
 - [How to send email developers want to receive](https://developerrelations.com/guides/how-to-send-email-developers-want-to-receive/) - Peter Cooper shares practical lessons from writing developer newsletters.
 - [How to Set Up Documentation as Code with Docusaurus and GitHub Actions](https://www.freecodecamp.org/news/set-up-docs-as-code-with-docusaurus-and-github-actions/)
 - [How to Start a Developer Podcast](https://dev.to/transistorfm/how-to-start-a-developer-podcast-56ba)
-- [How to use the DALL·E API](https://github.com/openai/openai-cookbook/blob/main/examples/dalle/Image_generations_edits_and_variations_with_DALL-E.ipynb)
+- [How to use the DALL·E API](https://github.com/openai/openai-cookbook/blob/c57984af4a98bdca7fc46ac461f32e184ee98ad9/examples/dalle/Image_generations_edits_and_variations_with_DALL-E.ipynb) - Archived OpenAI Cookbook notebook illustrating the former DALL·E generation, editing and variation APIs. Use the current image generation guide for new projects.
 - [How to write an API reference](https://developer.mozilla.org/en-US/docs/MDN/Writing_guidelines/Howto/Write_an_api_reference) - MDN explains how to turn a specification into consistent reference pages for developers.
 - [How to Write API Documentation: a Best Practices Guide](https://stoplight.io/api-documentation-guide)
 - [How to write code review comments](https://google.github.io/eng-practices/review/reviewer/comments.html) - Give clear, respectful review feedback that separates required fixes from optional suggestions.
@@ -3350,7 +3342,7 @@ Channels and recording archives covering developer advocacy and technical educat
 - [Natural Language Processing (NLP) Tutorial](https://www.geeksforgeeks.org/nlp/natural-language-processing-nlp-tutorial/)
 - [Natural Language Processing (NLP): A Complete Guide](https://www.deeplearning.ai/resources/natural-language-processing/)
 - [Navigating AI Safety & Compliance: A guide for CTOs](https://developers.googleblog.com/navigating-ai-safety-compliance-a-guide-for-ctos/)
-- [Navigating Community Engagement Metrics in Developer Communities](https://www.advocu.com/post/community-engagement-metrics-developer-communities)
+- [Navigating Community Engagement Metrics in Developer Communities](https://advocu.com/post/community-engagement-metrics-developer-communities)
 - [Node.js CLI Apps Best Practices](https://github.com/lirantal/nodejs-cli-apps-best-practices)
 - [NPS: The Ultimate Guide](https://www.qualtrics.com/articles/customer-experience/net-promoter-score/)
 - [Object Detection with YOLO and OpenCV](https://www.geeksforgeeks.org/computer-vision/object-detection-with-yolo-and-opencv/)
@@ -3397,6 +3389,7 @@ Channels and recording archives covering developer advocacy and technical educat
 - [PostgreSQL Guide](https://www.postgresguide.com/)
 - [Postman Best Practices for Flows](https://www.postman.com/postman-best-practices/flows/)
 - [Postmortem Culture: Learning from Failure](https://sre.google/sre-book/postmortem-culture/) - Google’s approach to documenting incidents and turning lessons into follow-up work.
+- [Postmortem Culture: Learning from Failure (Workbook)](https://sre.google/workbook/postmortem-culture/) - Compare incident reviews from Google’s Site Reliability Workbook and see how to turn findings into concrete follow-up work.
 - [Practical Guide to Internal Developer Portals](https://www.port.io/guide)
 - [Practical-Guide-to-Sentence-Transformers](https://github.com/skojaku/Practical-Guide-to-Sentence-Transformers)
 - [Pre-mortem project management strategy](https://www.atlassian.com/team-playbook/plays/pre-mortem) - Run a pre-mortem to uncover launch risks while there is still time to address them.
@@ -3428,8 +3421,10 @@ Channels and recording archives covering developer advocacy and technical educat
 - [Quickstart](https://huggingface.co/docs/transformers/en/quicktour)
 - [Quickstart - NVIDIA Triton Inference Server](https://docs.nvidia.com/deeplearning/triton-inference-server/user-guide/docs/getting_started/quickstart.html)
 - [Quickstart — Sentence Transformers documentation](https://sbert.net/docs/quickstart.html)
+- [Quickstart for GitHub Discussions](https://docs.github.com/en/discussions/quickstart) - Set up community discussions and write a welcome post for a repository or organization.
 - [Quickstart for Redpanda Self-Managed Data Platform](https://docs.redpanda.com/streaming/current/get-started/quick-start/) - Run a local streaming cluster and work with sample messages.
 - [Quickstart: Create and deploy an agent](https://learn.microsoft.com/en-us/microsoft-copilot-studio/fundamentals-get-started)
+- [Quickstart: Vector and full-text search](https://www.elastic.co/docs/solutions/search/get-started/quickstarts) - Use Elastic’s quickstart to compare full-text, semantic and hybrid search on a shared dataset.
 - [RAG evaluation: Complete guide 2026](https://www.superannotate.com/blog/rag-evaluation)
 - [Raising the Next Generation of DevRel](https://lornajane.net/posts/2023/raising-the-next-generation-of-devrel)
 - [ReadMe Documentation Guides](https://docs.readme.com/main/docs/guides)
@@ -3480,6 +3475,7 @@ Channels and recording archives covering developer advocacy and technical educat
 - [Speakers and call for proposals - Write the Docs](https://www.writethedocs.org/organizer-guide/confs/cfp/) - Plan proposal review, select talks and support speakers through the conference.
 - [Speaking.io](https://speaking.io/)
 - [Spinning Up in Deep RL](https://spinningup.openai.com/en/latest/)
+- [SRE Engagement Model](https://sre.google/workbook/engagement-model/) - Study how Google’s reliability engineers set expectations, agree on service readiness and hand over operational responsibilities.
 - [Stability AI API reference](https://docs.stability.ai/api-reference)
 - [Standard Webhooks specification](https://github.com/standard-webhooks/standard-webhooks/blob/main/spec/standard-webhooks.md) - Compare webhook message formats, event identifiers, signing and delivery conventions when designing an integration.
 - [Starting an Open Source Project](https://opensource.guide/starting-a-project/)
@@ -3616,6 +3612,7 @@ Channels and recording archives covering developer advocacy and technical educat
 - [What Is Model Deployment? Strategies & Best Practices](https://www.clarifai.com/blog/model-deployment/)
 - [What is multimodal AI: A complete 2026 guide](https://www.tile.ai/blog/multimodal-ai-guide)
 - [What is Multimodal AI?](https://www.ibm.com/think/topics/multimodal-ai)
+- [What is OpenAPI?](https://openapis.org/what-is-openapi/) - The OpenAPI Initiative shows how a description of an API can support requirements, documentation, testing and client generation.
 - [What Is Quantum Computing?](https://www.ibm.com/think/topics/quantum-computing)
 - [What is responsible AI?](https://www.ibm.com/think/topics/responsible-ai)
 - [What is Retrieval-Augmented Generation (RAG)?](https://cloud.google.com/use-cases/retrieval-augmented-generation)
@@ -3647,6 +3644,8 @@ Curated AI agent skills in the `SKILL.md` format that support DevRel workflows. 
 - [agent-experience](https://github.com/deepseek-ai/deepseek-harness/tree/master/.agents/skills/agent-experience) - By deepseek-ai.
 
 - [customer-insight-research](https://github.com/Significant-Gravitas/AutoGPT/tree/master/autogpt_platform/catalog/skills/customer-insight-research) - By Significant-Gravitas.
+
+- [developer-and-api-motion](https://github.com/Significant-Gravitas/AutoGPT/tree/master/autogpt_platform/catalog/skills/developer-and-api-motion) - By Significant-Gravitas.
 
 - [devex-review](https://github.com/garrytan/gstack/tree/main/devex-review) - By garrytan.
 
