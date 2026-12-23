@@ -34,8 +34,7 @@ After reviewing and adding an Agent Skill, run
 `node scripts/refresh-skills.mjs --normalize-existing` to normalize its entry
 and update counts without contacting SkillsMP. This command changes only
 `README.md`. It leaves any pending review queue in
-`scripts/skills-refresh-report.json` untouched. Only a successful API refresh
-with `SKILLSMP_API_KEY` writes the discovery report.
+`scripts/skills-refresh-report.json` untouched. Only a successful API refresh writes the discovery report.
 
 Run `pnpm precommit` to validate the working tree and check staged whitespace.
 GitHub runs the same catalog tests and awesome-lint on every PR, plus actionlint.
@@ -44,8 +43,13 @@ also includes sites that block automated access. Check the final destination and
 page title before removing a link. A successful HTTP response can still lead to
 a parked domain, sign-in screen or different article.
 
-Sunday discovery needs `SKILLSMP_API_KEY`. It opens one review PR with a candidate
-report. Only a maintainer's reviewed README edit can publish a new source.
+Sunday discovery uses the [public SkillsMP keyword search](https://skillsmp.com/llms.txt).
+Run `node scripts/refresh-skills.mjs --public-search` to reproduce it. Twelve
+searches cover eight categories. The job spaces requests seven seconds apart
+and stops on an exhausted allowance or an incomplete category. It keeps one
+review PR with a candidate report. For an account-based run, set
+`SKILLSMP_API_KEY` locally and omit `--public-search`. Choose the access mode
+before starting and respect any retry deadline. Only a maintainer's reviewed README edit can publish a new source.
 Use a scoped `GH_PAT` for automated PRs to trigger checks, or allow Actions to
 create pull requests with the repository token and check the PR's workflow
 status before merging. The separate `DOWNSTREAM_PAT` needs Contents write on

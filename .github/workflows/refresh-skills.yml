@@ -40,9 +40,8 @@ jobs:
         run: pnpm install --frozen-lockfile --ignore-scripts
 
       - name: Refresh skills from SkillsMP API
-        env:
-          SKILLSMP_API_KEY: ${{ secrets.SKILLSMP_API_KEY }}
-        run: node scripts/refresh-skills.mjs
+        # Public keyword search keeps the account's private allowance separate.
+        run: node scripts/refresh-skills.mjs --public-search
 
       # Preserve the exact API report before reconciling the review branch.
       - name: Upload refresh report

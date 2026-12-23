@@ -6,11 +6,12 @@
  * the "## Agent Skills" section in README.md.
  *
  * Usage:
+ *   node scripts/refresh-skills.mjs --public-search
  *   SKILLSMP_API_KEY=sk_live_... node scripts/refresh-skills.mjs
  *   node scripts/refresh-skills.mjs --normalize-existing
  *
- * Rate-limit aware: uses 2s delay between API calls.
- * Designed to run weekly via GitHub Actions to stay well within limits.
+ * Public searches are paced below 10 attempts per minute, including retries.
+ * Select one access mode before the run. Never switch modes on a rate limit.
  */
 
 import fs from "fs";
@@ -22,13 +23,14 @@ const __dirname = path.dirname(fileURLToPath(import.meta.url));
 const README_PATH = path.join(__dirname, "..", "README.md");
 const REPORT_PATH = path.join(__dirname, "skills-refresh-report.json");
 
-const API_KEY = process.env.SKILLSMP_API_KEY;
+const publicSearch = process.argv.includes("--public-search");
+const API_KEY = publicSearch ? undefined : process.env.SKILLSMP_API_KEY;
 
 const API_BASE = "https://skillsmp.com/api/v1/skills/search";
-const RATE_LIMIT_DELAY = 2000; // 2s between requests — conservative
+const RATE_LIMIT_DELAY = publicSearch ? 7000 : 2000;
 const FETCH_TIMEOUT_MS = 15_000;
 const MAX_FETCH_ATTEMPTS = 4;
-const MAX_RETRY_DELAY_MS = 30_000;
+const MAX_RETRY_DELAY_MS = 75_000;
 const MAX_RESPONSE_BYTES = 2 * 1024 * 1024;
 
 function normalizeLineEndings(value) {
@@ -51,31 +53,31 @@ export const CATEGORIES = {
   },
   "technical-writing-documentation": {
     title: "Technical Writing & Documentation",
-    queries: ["technical writing", "documentation", "api documentation"],
+    queries: ["technical writing", "api documentation"],
   },
   "content-creation-marketing": {
     title: "Content Creation & Marketing",
-    queries: ["content creation", "blog writing", "newsletter writing"],
+    queries: ["blog writing"],
   },
   "speaking-presentations": {
     title: "Speaking & Presentations",
-    queries: ["presentation", "public speaking", "conference talk"],
+    queries: ["presentation", "public speaking"],
   },
   "community-building": {
     title: "Community Building",
-    queries: ["community management", "community engagement", "discord bot"],
+    queries: ["community management"],
   },
   "code-review-developer-tools": {
     title: "Code Review & Developer Tools",
-    queries: ["code review", "code quality", "linting"],
+    queries: ["code review"],
   },
   "ai-llm-tools": {
     title: "AI & LLM Tools",
-    queries: ["llm", "prompt engineering", "ai tools"],
+    queries: ["prompt engineering"],
   },
   "api-design-developer-experience": {
     title: "API Design & Developer Experience",
-    queries: ["api design", "api documentation", "developer tools"],
+    queries: ["api design"],
   },
 };
 
@@ -230,7 +232,9 @@ function retryDelayMs(response, attempt) {
       : Date.parse(retryAfter) - Date.now();
     if (delay > MAX_RETRY_DELAY_MS) {
       // Stop this run instead of retrying earlier than the server permits.
-      throw new Error("SkillsMP Retry-After exceeds the retry budget");
+      throw new Error(
+        `SkillsMP Retry-After exceeds the retry budget (HTTP ${response.status}, ${Math.ceil(delay / 1000)} seconds). Keeping the existing review queue.`,
+      );
     }
     if (Number.isFinite(delay)) return Math.max(0, delay);
   }
@@ -258,8 +262,8 @@ export async function fetchSkills(
   limit = 20,
   { fetchImpl = fetch, sleepImpl = sleep } = {},
 ) {
-  if (!Number.isSafeInteger(limit) || limit < 1 || limit > 100)
-    throw new Error("Expected a SkillsMP result limit between 1 and 100");
+  if (!Number.isSafeInteger(limit) || limit < 1 || limit > 50)
+    throw new Error("Expected a SkillsMP result limit between 1 and 50");
   const url = `${API_BASE}?q=${encodeURIComponent(query)}&limit=${limit}`;
 
   for (let attempt = 0; attempt < MAX_FETCH_ATTEMPTS; attempt++) {
@@ -268,12 +272,18 @@ export async function fetchSkills(
       response = await fetchImpl(url, {
         redirect: "manual",
         headers: {
-          Authorization: `Bearer ${API_KEY}`,
-          "Content-Type": "application/json",
+          ...(API_KEY ? { Authorization: `Bearer ${API_KEY}` } : {}),
+          Accept: "application/json",
         },
         signal: AbortSignal.timeout(FETCH_TIMEOUT_MS),
       });
-      if (response.ok) body = await readSkillPage(response);
+      if (
+        response.ok ||
+        response.status === 503 ||
+        (response.status === 429 &&
+          response.headers.get("content-type")?.includes("application/json"))
+      )
+        body = await readSkillPage(response);
       else await response.body?.cancel();
     } catch (error) {
       if (attempt === MAX_FETCH_ATTEMPTS - 1) {
@@ -305,12 +315,30 @@ export async function fetchSkills(
         throw new Error(`SkillsMP exceeded the result limit for "${query}"`);
       return skills;
     }
+    // A 503 may represent a billable search. Do not repeat an uncertain charge.
+    if (body) {
+      let code;
+      try {
+        code = JSON.parse(body)?.error?.code;
+      } catch {
+        // Intermediaries may return HTML for transient errors.
+      }
+      if (code === "SEARCH_COMPLETION_UNCERTAIN")
+        throw new Error(
+          "SkillsMP reported uncertain completion. Check usage before retrying.",
+        );
+      if (code === "DAILY_QUOTA_EXCEEDED" || code === "MONTHLY_QUOTA_EXCEEDED")
+        throw new Error(
+          `SkillsMP ${code}. Wait for the allowance to reset. The review queue is unchanged.`,
+        );
+    }
     const retryable =
       [408, 425, 429].includes(response.status) || response.status >= 500;
     if (!retryable || attempt === MAX_FETCH_ATTEMPTS - 1) {
       throw new Error(`SkillsMP returned ${response.status} for "${query}"`);
     }
-    await sleepImpl(retryDelayMs(response, attempt));
+    const delay = retryDelayMs(response, attempt);
+    await sleepImpl(publicSearch ? Math.max(delay, RATE_LIMIT_DELAY) : delay);
   }
 }
 
@@ -740,8 +768,8 @@ export function assertSafeRefresh(readme, existing, selected) {
 
 async function main() {
   const normalizeExistingOnly = process.argv.includes("--normalize-existing");
-  if (!normalizeExistingOnly && !API_KEY) {
-    throw new Error("SKILLSMP_API_KEY environment variable is required");
+  if (!normalizeExistingOnly && !publicSearch && !API_KEY) {
+    throw new Error("Specify --public-search or set SKILLSMP_API_KEY");
   }
 
   console.log("=== Agent Skills Refresh ===");
