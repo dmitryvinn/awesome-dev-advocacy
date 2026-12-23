@@ -89,6 +89,7 @@ export const CURATED_SKILL_NAMES = {
   "developer-advocacy-relations": [
     "agent-experience",
     "customer-insight-research",
+    "developer-and-api-motion",
     "devex-review",
     "plan-devex-review",
     "product-roadmap-and-prioritization",

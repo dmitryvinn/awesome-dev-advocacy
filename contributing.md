@@ -49,10 +49,15 @@ searches cover eight categories. The job spaces requests seven seconds apart
 and stops on an exhausted allowance or an incomplete category. It keeps one
 review PR with a candidate report. For an account-based run, set
 `SKILLSMP_API_KEY` locally and omit `--public-search`. Choose the access mode
-before starting and respect any retry deadline. Only a maintainer's reviewed README edit can publish a new source.
-Use a scoped `GH_PAT` for automated PRs to trigger checks, or allow Actions to
-create pull requests with the repository token and check the PR's workflow
-status before merging. The separate `DOWNSTREAM_PAT` needs Contents write on
+before starting and respect any retry deadline.
+
+The complete report is an Actions artifact for 30 days. The review PR
+shortlists new names related to developer education and flags repository
+changes. Review the full artifact for adjacent topics and alternate paths.
+Only a reviewed README edit publishes a skill. Allow Actions to create pull
+requests with the repository token or configure a scoped `GH_PAT`. The job
+explicitly starts validation on the review branch. Check its result before
+merging. The separate `DOWNSTREAM_PAT` needs Contents write on
 the private Academy repository for the README update notification.
 
 The link jobs check scan coverage against the README before updating an issue.
