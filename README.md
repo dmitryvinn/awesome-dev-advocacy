@@ -12,7 +12,7 @@
 	<a href="https://twitter.com/DmitryVinnik">Twitter</a>&nbsp;&nbsp;&nbsp;
 </p>
 
-Awesome Developer Advocacy is a curated list of **3358** resources for people who help developers learn, build and contribute. It follows the [Awesome](https://github.com/sindresorhus/awesome) format created by Sindre Sorhus.
+Awesome Developer Advocacy is a curated list of **3357** resources for people who help developers learn, build and contribute. It follows the [Awesome](https://github.com/sindresorhus/awesome) format created by Sindre Sorhus.
 
 Start with the guides for writing documentation, giving a talk or building a community. The collection also covers technical program management and forward deployed engineering, from coordinating a launch to testing an integration with customers. Dated reports and recordings are historical references.
 
@@ -2724,7 +2724,6 @@ Channels and recording archives covering developer advocacy and technical educat
 - [Tokscale](https://github.com/junhoyeo/tokscale) - Compare token usage and estimated costs across AI coding agents with a command-line tool and dashboard.
 - [Tonic.ai](https://www.tonic.ai/)
 - [Top developer experience AI tools](https://eliteai.tools/tag/developer-experience)
-- [Topcoder](https://www.topcoder.com/ai-hub/ai-exponential-league) - See how Topcoder’s AI Exponential League explains its developer challenges, points and season standings.
 - [TopoJSON](https://github.com/mbostock/topojson)
 - [Transformers GitHub Repository](https://github.com/huggingface/transformers)
 - [transistor.fm](https://transistor.fm/)
