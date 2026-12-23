@@ -12,7 +12,7 @@
 	<a href="https://twitter.com/DmitryVinnik">Twitter</a>&nbsp;&nbsp;&nbsp;
 </p>
 
-Awesome Developer Advocacy is a curated list of **3357** resources for people who help developers learn, build and contribute. It follows the [Awesome](https://github.com/sindresorhus/awesome) format created by Sindre Sorhus.
+Awesome Developer Advocacy is a curated list of **3356** resources for people who help developers learn, build and contribute. It follows the [Awesome](https://github.com/sindresorhus/awesome) format created by Sindre Sorhus.
 
 Start with the guides for writing documentation, giving a talk or building a community. The collection also covers technical program management and forward deployed engineering, from coordinating a launch to testing an integration with customers. Dated reports and recordings are historical references.
 
@@ -1220,7 +1220,6 @@ Blogs, publication archives and changelogs from DevRel practitioners and develop
 - [The Key Metrics Behind Developer-Led API Growth](https://nordicapis.com/the-key-metrics-behind-developer-led-api-growth/)
 - [The Modern Data Stack: Past, Present, and Future](https://www.getdbt.com/blog/future-of-the-modern-data-stack)
 - [The Podcast Beginner's Fast Start Guide — Big Technology Edition](https://kantrowitz.medium.com/the-podcast-beginners-fast-start-guide-big-technology-edition-b7c04a38b3ae)
-- [The Potential of Generative AI for Developers](https://futureskillsacademy.com/blog/generative-ai-for-developers/)
 - [The power of developer-led accessibility advocacy](https://www.deque.com/blog/the-power-of-developer-led-accessibility-advocacy/)
 - [The Power of Lampshading](https://www.swyx.io/lampshading)
 - [The Power of Perspectives: Understanding the Importance of Diversity in Tech](https://www.techbuffalo.org/the-power-of-perspectives-understanding-the-importance-of-diversity-in-tech/)
@@ -2087,7 +2086,7 @@ Channels and recording archives covering developer advocacy and technical educat
 - [CMX community](https://www.cmxhub.com/community)
 - [CNCF Ambassador Program](https://www.cncf.io/people/ambassadors/)
 - [CNCF community groups](https://ocgroups.dev/cncf) - Find local cloud native groups, meetups and opportunities to speak.
-- [CoDeAr](https://codear.org/)
+- [CoDeAr](https://web.archive.org/web/20250617234836/https://codear.org/) - June 2025 archive of the Argentine developer community’s projects and educational activities.
 - [Codecademy Discord](https://discord.com/invite/codecademy)
 - [CodeNewbie](https://www.codenewbie.org/)
 - [Coding - Twitch](https://www.twitch.tv/directory/collection/software-game-development-streams)
