@@ -4,19 +4,39 @@ on:
   push:
     branches: [main]
     paths:
-      - 'conferences.json'
-  workflow_dispatch:    # ← add this line
+      - "README.md"
+  workflow_dispatch:
 
-      
+concurrency:
+  group: notify-downstream
+  cancel-in-progress: false
 
 jobs:
   notify:
-    runs-on: ubuntu-latest
+    runs-on: ubuntu-24.04
+    if: github.ref == 'refs/heads/main'
+    timeout-minutes: 5
+    permissions:
+      contents: read
     steps:
+      - name: Checkout
+        uses: actions/checkout@3d3c42e5aac5ba805825da76410c181273ba90b1 # v7.0.1
+        with:
+          persist-credentials: false
+
+      - name: Setup Node.js
+        uses: actions/setup-node@8fccf151e3ba8038c300f83b40c8fd1e94f9c5ce # v7.2.0
+        with:
+          node-version-file: .nvmrc
+          package-manager-cache: false
+
+      - name: Validate the catalog before notifying the Academy
+        run: node scripts/validate-readme.mjs
+
       - name: Trigger devrelacademy.com content sync
-        uses: peter-evans/repository-dispatch@v3
+        uses: peter-evans/repository-dispatch@28959ce8df70de7be546dd1250a005dd32156697 # v4.0.1
         with:
           token: ${{ secrets.DOWNSTREAM_PAT }}
           repository: dmitryvinn/devrelacademy.com
           event-type: upstream-content-changed
-          client-payload: '{"source": "awesome-dev-advocacy", "trigger": "readme-push"}'
+          client-payload: '{"source": "awesome-dev-advocacy", "trigger": "${{ github.event_name }}", "sha": "${{ github.sha }}", "run_id": "${{ github.run_id }}"}'

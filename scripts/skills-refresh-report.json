@@ -1,6 +1,121 @@
 {
-  "timestamp": "2026-11-15T13:21:20.767Z",
-  "totalSkills": 369,
-  "newSkillsAdded": 11,
+  "mode": "api-refresh",
+  "totalSkills": 100,
+  "skillsRemovedDuringNormalization": 0,
+  "filteredExistingSkills": 0,
+  "reviewCandidates": [
+    {
+      "name": "add-community-extension",
+      "author": "github",
+      "skillUrl": "https://skillsmp.com/creators/github/spec-kit/github-skills-add-community-extension",
+      "githubUrl": "https://github.com/github/spec-kit/tree/main/.github/skills/add-community-extension",
+      "reviewReason": "new-skill",
+      "suggestedCategory": "Community Building"
+    },
+    {
+      "name": "perfect-docs",
+      "author": "mattpocock",
+      "skillUrl": "https://skillsmp.com/creators/mattpocock/skills/skills-in-progress-perfect-docs",
+      "githubUrl": "https://github.com/mattpocock/skills/tree/main/skills/in-progress/perfect-docs",
+      "reviewReason": "new-skill",
+      "suggestedCategory": "Code Review & Developer Tools"
+    },
+    {
+      "name": "n8n-community-pr-readiness-check",
+      "author": "n8n-io",
+      "skillUrl": "https://skillsmp.com/creators/n8n-io/n8n/agents-skills-community-pr-readiness-check",
+      "githubUrl": "https://github.com/n8n-io/n8n/tree/master/.agents/skills/community-pr-readiness-check",
+      "reviewReason": "new-skill",
+      "suggestedCategory": "Community Building"
+    },
+    {
+      "name": "n8n-create-community-node-lint-rule",
+      "author": "n8n-io",
+      "skillUrl": "https://skillsmp.com/creators/n8n-io/n8n/agents-skills-create-community-node-lint-rule",
+      "githubUrl": "https://github.com/n8n-io/n8n/tree/master/.agents/skills/create-community-node-lint-rule",
+      "reviewReason": "new-skill",
+      "suggestedCategory": "Community Building"
+    },
+    {
+      "name": "n8n-public-api",
+      "author": "n8n-io",
+      "skillUrl": "https://skillsmp.com/creators/n8n-io/n8n/agents-skills-public-api",
+      "githubUrl": "https://github.com/n8n-io/n8n/tree/master/.agents/skills/public-api",
+      "reviewReason": "new-skill",
+      "suggestedCategory": "Speaking & Presentations"
+    },
+    {
+      "name": "community-import-smoke-test",
+      "author": "nexu-io",
+      "skillUrl": "https://skillsmp.com/creators/nexu-io/open-design/plugins-community-import-smoke-test",
+      "githubUrl": "https://github.com/nexu-io/open-design/tree/main/plugins/community/import-smoke-test",
+      "reviewReason": "new-skill",
+      "suggestedCategory": "Community Building"
+    },
+    {
+      "name": "community-registry-starter",
+      "author": "nexu-io",
+      "skillUrl": "https://skillsmp.com/creators/nexu-io/open-design/plugins-community-registry-starter",
+      "githubUrl": "https://github.com/nexu-io/open-design/tree/main/plugins/community/registry-starter",
+      "reviewReason": "new-skill",
+      "suggestedCategory": "Community Building"
+    },
+    {
+      "name": "od-share-to-community",
+      "author": "nexu-io",
+      "skillUrl": "https://skillsmp.com/creators/nexu-io/open-design/plugins-official-scenarios-od-share-to-community",
+      "githubUrl": "https://github.com/nexu-io/open-design/tree/main/plugins/_official/scenarios/od-share-to-community",
+      "reviewReason": "new-skill",
+      "suggestedCategory": "Community Building"
+    },
+    {
+      "name": "openai-docs",
+      "author": "openai",
+      "skillUrl": "https://skillsmp.com/creators/openai/codex/codex-rs-skills-src-assets-samples-openai-docs",
+      "githubUrl": "https://github.com/openai/codex/tree/main/codex-rs/skills/src/assets/samples/openai-docs",
+      "reviewReason": "new-skill",
+      "suggestedCategory": "Developer Advocacy & Relations"
+    },
+    {
+      "name": "openai-whisper-api",
+      "author": "openclaw",
+      "skillUrl": "https://skillsmp.com/creators/openclaw/openclaw/skills-openai-whisper-api",
+      "githubUrl": "https://github.com/openclaw/openclaw/tree/main/skills/openai-whisper-api",
+      "reviewReason": "new-skill",
+      "suggestedCategory": "Technical Writing & Documentation"
+    },
+    {
+      "name": "openclaw-refactor-docs",
+      "author": "openclaw",
+      "skillUrl": "https://skillsmp.com/creators/openclaw/openclaw/agents-skills-openclaw-refactor-docs",
+      "githubUrl": "https://github.com/openclaw/openclaw/tree/main/.agents/skills/openclaw-refactor-docs",
+      "reviewReason": "new-skill",
+      "suggestedCategory": "Speaking & Presentations"
+    },
+    {
+      "name": "technical-documentation",
+      "author": "openclaw",
+      "skillUrl": "https://skillsmp.com/creators/openclaw/openclaw/agents-skills-technical-documentation",
+      "githubUrl": "https://github.com/openclaw/openclaw/tree/main/.agents/skills/technical-documentation",
+      "reviewReason": "new-skill",
+      "suggestedCategory": "Technical Writing & Documentation"
+    },
+    {
+      "name": "client-proposal-writing",
+      "author": "Significant-Gravitas",
+      "skillUrl": "https://skillsmp.com/creators/significant-gravitas/autogpt/autogpt-platform-catalog-skills-client-proposal-writing",
+      "githubUrl": "https://github.com/Significant-Gravitas/AutoGPT/tree/master/autogpt_platform/catalog/skills/client-proposal-writing",
+      "reviewReason": "new-skill",
+      "suggestedCategory": "Speaking & Presentations"
+    },
+    {
+      "name": "community-sweep",
+      "author": "thedotmack",
+      "skillUrl": "https://skillsmp.com/creators/thedotmack/claude-mem/claude-skills-community-sweep",
+      "githubUrl": "https://github.com/thedotmack/claude-mem/tree/main/.claude/skills/community-sweep",
+      "reviewReason": "new-skill",
+      "suggestedCategory": "Community Building"
+    }
+  ],
   "categoriesProcessed": 8
 }
