@@ -2491,6 +2491,7 @@ Channels and recording archives covering developer advocacy and technical educat
 - [Gemini](https://deepmind.google/technologies/gemini/)
 - [Gemma 4](https://deepmind.google/models/gemma/gemma-4/)
 - [Generative AI | Build AI-powered apps with speed, security, and scalability](https://firebase.google.com/products/generative-ai)
+- [GetYouTubeTranscript](https://getyoutubetranscript.com/)
 - [GGV Capital API-First Index](https://www.apifirstindex.com/)
 - [gifcurry (for Linux/Mac)](https://github.com/lettier/gifcurry)
 - [gifsicle](https://www.lcdf.org/gifsicle/)
