@@ -2575,6 +2575,7 @@ Channels and recording archives covering developer advocacy and technical educat
 - [Luma](https://luma.com/)
 - [Lychee](https://github.com/lycheeverse/lychee) - Check links in documentation and Markdown repositories from the command line or CI.
 - [MadCap Flare](https://www.madcapsoftware.com/products/flare/)
+- [Magic Hour](https://magichour.ai/)
 - [Make My Persona - Free AI Buyer Persona Template Generator (2026)](https://www.hubspot.com/make-my-persona)
 - [markdownlint](https://github.com/markdownlint/markdownlint)
 - [Medical AI API - Dr7.ai](https://dr7.ai/access-api)
