@@ -10,7 +10,7 @@
     "validate:readme": "node scripts/validate-readme.mjs"
   },
   "devDependencies": {
-    "awesome-lint": "2.2.1"
+    "awesome-lint": "2.3.0"
   },
   "engines": {
     "node": ">=22.12 <23"
