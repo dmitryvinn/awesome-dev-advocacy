@@ -2,96 +2,44 @@ name: Resource Freshness Audit
 
 on:
   schedule:
-    - cron: '0 9 1 * *'   # Monthly — 1st of month 09:00 UTC
+    - cron: "41 9 1 * *" # Monthly — 1st of month 09:41 UTC
   workflow_dispatch:
+
+concurrency:
+  group: resource-freshness-audit
+  cancel-in-progress: false
 
 jobs:
   freshness-audit:
-    runs-on: ubuntu-latest
-    timeout-minutes: 30
+    if: github.ref == 'refs/heads/main'
+    runs-on: ubuntu-24.04
+    timeout-minutes: 60
     permissions:
       issues: write
       contents: read
     steps:
       - name: Checkout
-        uses: actions/checkout@v4
-
-      - name: Deep link check with Lychee
-        uses: lycheeverse/lychee-action@v2
+        uses: actions/checkout@3d3c42e5aac5ba805825da76410c181273ba90b1 # v7.0.1
         with:
-          args: >-
-            --verbose
-            --no-progress
-            --accept 200,204,301,302,307,308
-            --timeout 60
-            --max-retries 5
-            --exclude-mail
-            --max-concurrency 5
-            README.md
-          output: freshness-report.md
-          fail: false
+          persist-credentials: false
 
-      - name: Create or update freshness issue
-        uses: actions/github-script@v7
+      - name: Check catalog URLs
+        run: bash scripts/run-link-audit.sh monthly
+        env:
+          GITHUB_TOKEN: ${{ github.token }}
+
+      - name: Summarize and update the monthly review issue
+        uses: actions/github-script@3a2844b7e9c422d3c10d287c895573f7108da1b3 # v9.0.0
         with:
           script: |
-            const fs = require('fs');
-            const report = fs.readFileSync('freshness-report.md', 'utf8');
-            const failures = (report.match(/\[FAIL\]|\[ERROR\]/g) || []).length;
-            const redirects = (report.match(/\[REDIRECT\]/g) || []).length;
-            const problems = failures + redirects;
-            if (problems === 0) {
-              console.log('All resources healthy — skipping issue');
-              return;
-            }
+            const { reportLinks } = await import(process.cwd() + '/scripts/link-report.mjs');
+            await reportLinks({ github, context, core }, 'monthly');
 
-            const body = [
-              `## Resource Freshness Audit`,
-              ``,
-              `Monthly audit found **${failures}** broken and **${redirects}** redirected link(s).`,
-              ``,
-              `<details><summary>Full Report</summary>`,
-              ``,
-              '```',
-              report,
-              '```',
-              `</details>`,
-              ``,
-              `_Generated on ${new Date().toISOString().split('T')[0]}._`,
-            ].join('\n');
-
-            const { data: issues } = await github.rest.issues.listForRepo({
-              owner: context.repo.owner,
-              repo: context.repo.repo,
-              state: 'open',
-              labels: 'freshness-audit',
-              per_page: 1,
-            });
-
-            const title = `Freshness Audit — ${failures} broken, ${redirects} redirected`;
-
-            if (issues.length > 0) {
-              await github.rest.issues.update({
-                owner: context.repo.owner,
-                repo: context.repo.repo,
-                issue_number: issues[0].number,
-                title,
-                body,
-              });
-            } else {
-              await github.rest.issues.create({
-                owner: context.repo.owner,
-                repo: context.repo.repo,
-                title,
-                body,
-                labels: ['freshness-audit'],
-              });
-            }
-
-      - name: Upload report
+      - name: Upload complete link report
         if: always()
-        uses: actions/upload-artifact@v4
+        uses: actions/upload-artifact@cf430e030ddbb5b0abf93d22962f4752f3646cd9 # v7.0.2
         with:
-          name: freshness-report-${{ github.run_id }}
-          path: freshness-report.md
+          name: monthly-links-${{ github.run_id }}-${{ github.run_attempt }}
+          path: ${{ runner.temp }}/links.json
+          if-no-files-found: error
           retention-days: 90
