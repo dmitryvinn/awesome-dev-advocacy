@@ -12,7 +12,7 @@
 	<a href="https://twitter.com/DmitryVinnik">Twitter</a>&nbsp;&nbsp;&nbsp;
 </p>
 
-Awesome Developer Advocacy is a curated list of **3356** resources for people who help developers learn, build and contribute. It follows the [Awesome](https://github.com/sindresorhus/awesome) format created by Sindre Sorhus.
+Awesome Developer Advocacy is a curated list of **3357** resources for people who help developers learn, build and contribute. It follows the [Awesome](https://github.com/sindresorhus/awesome) format created by Sindre Sorhus.
 
 Start with the guides for writing documentation, giving a talk or building a community. The collection also covers technical program management and forward deployed engineering, from coordinating a launch to testing an integration with customers. Dated reports and recordings are historical references.
 
@@ -1837,6 +1837,7 @@ Channels and recording archives covering developer advocacy and technical educat
 - [Base.cs Podcast](https://www.codenewbie.org/basecs)
 - [Break Point](https://open.spotify.com/show/20gZbxGmf7c1WperGjzg18)
 - [Build to Succeed](https://verygood.ventures/podcasts)
+- [Chain of Thought](https://chainofthought.show/)
 - [Changelog Master Feed](https://podcasts.apple.com/us/podcast/changelog-master-feed/id1164554936)
 - [ChatGPT & Prompt Engineering Podcast](https://podcasts.apple.com/us/podcast/chatgpt-prompt-engineering-podcast/id1681150814)
 - [Cloud Native Podcast archive](https://podcasts.apple.com/us/podcast/cloud-native-podcast/id1207906264) - Matt Farina and Matt Butcher discuss early cloud native development and the 2017 conference circuit.
